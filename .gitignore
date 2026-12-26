@@ -1,0 +1,23 @@
+# Local runtime, generated files, model weights and saves
+work/
+**/__pycache__/
+*.py[cod]
+*.gguf
+*.log
+*.env
+.env.*
+*.key
+*.pem
+*.pfx
+**/saves/
+**/savegames/
+**/user-data/
+**/app-runtime/
+**/desktop-src/sdk/
+**/localdm/runtime/
+**/localdm/testchunk
+*.dll
+*.exe
+*.zip
+# Keep the explicitly curated engine/test source archive
+!outputs/规则验收/引擎及测试源码.zip

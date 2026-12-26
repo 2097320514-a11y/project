@@ -1,0 +1,1082 @@
+﻿规则编号,类型,名称,适用范围,接入程度,已验证场景数,通过的具体断言（不代表全部机制）,说明
+spell:acid-arrow,法术,强酸箭,法师,战术,1,攻击命中、生命下降及动作消耗,Acid Arrow · 2
+spell:acid-splash,法术,酸液飞溅,术士 / 法师 / 奇械师,战术,1,豁免失败时扣血及记录,Acid Splash · 戏法
+spell:aid,法术,援助术,牧师 / 圣武士 / 奇械师,战术,1,生命值上限增加，重复不叠加,Aid · 2
+spell:alarm,法术,警报术,游侠 / 法师 / 奇械师,资源,0,,Alarm · 1
+spell:alter-self,法术,变身术,术士 / 法师 / 奇械师,战术,1,水生适应获得游泳速度,Alter Self · 2 · 专注
+spell:animal-friendship,法术,动物友谊,吟游诗人 / 德鲁伊 / 游侠,战术,1,只影响低智力野兽,Animal Friendship · 1
+spell:animal-messenger,法术,动物信使,吟游诗人 / 德鲁伊 / 游侠,资源,0,,Animal Messenger · 2
+spell:animal-shapes,法术,动物形态,德鲁伊,查阅,0,,Animal Shapes · 8 · 专注
+spell:animate-dead,法术,操纵死尸,牧师 / 法师,查阅,0,,Animate Dead · 3
+spell:animate-objects,法术,活化物件,吟游诗人 / 术士 / 法师 / 奇械师,查阅,0,,Animate Objects · 5 · 专注
+spell:antilife-shell,法术,反生物护罩,德鲁伊,战术,1,阻止生物靠近，不死生物可通过,Antilife Shell · 5 · 专注
+spell:antimagic-field,法术,反魔法力场,牧师 / 法师,查阅,0,,Antimagic Field · 8 · 专注
+spell:antipathy-sympathy,法术,嫌恶或诱惑,德鲁伊 / 法师,查阅,0,,Antipathy/Sympathy · 8
+spell:arcane-eye,法术,秘法眼,牧师 / 法师 / 奇械师,资源,0,,Arcane Eye · 4 · 专注
+spell:arcane-hand,法术,奥术之手,法师,查阅,0,,Arcane Hand · 5 · 专注
+spell:arcane-lock,法术,秘法锁,法师 / 奇械师,资源,0,,Arcane Lock · 2 · 消耗 金粉 25 gp
+spell:arcane-sword,法术,奥术剑,吟游诗人 / 法师,战术,1,攻击命中、生命下降及动作消耗,Arcane Sword · 7 · 专注
+spell:arcanists-magic-aura,法术,魔法灵光,法师,资源,0,,Arcanist's Magic Aura · 2
+spell:astral-projection,法术,星界投射,牧师 / 邪术师 / 法师,查阅,0,,Astral Projection · 9
+spell:augury,法术,卜筮术,牧师,资源,0,,Augury · 2
+spell:awaken,法术,启蒙术,吟游诗人 / 德鲁伊,查阅,0,,Awaken · 5
+spell:bane,法术,灾祸术,吟游诗人 / 牧师,战术,1,状态附加与持续时间,Bane · 1 · 专注
+spell:banishment,法术,放逐术,牧师 / 圣武士 / 术士 / 邪术师 / 法师,战术,1,魅力豁免与暂离保护,Banishment · 4 · 专注
+spell:barkskin,法术,树肤术,德鲁伊 / 游侠,战术,1,状态附加与持续时间,Barkskin · 2 · 专注
+spell:beacon-of-hope,法术,希望信标,牧师,战术,1,状态附加与持续时间,Beacon of Hope · 3 · 专注
+spell:bestow-curse,法术,降咒,吟游诗人 / 牧师 / 法师,战术,5,只对施术者攻击劣势，断专注后解除 / 4环持续时间和专注 / 5环持续时间和专注 / 7环持续时间和专注 / 9环持续时间和专注,Bestow Curse · 3 · 专注
+spell:black-tentacles,法术,黑触手,法师,战术,1,创建地图区域及解除专注清理,Black Tentacles · 4 · 专注
+spell:blade-barrier,法术,剑刃护壁,牧师,战术,1,困难地形与回合开始挥砍,Blade Barrier · 6 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:bless,法术,祝福术,牧师 / 圣武士,战术,1,状态附加与持续时间,Bless · 1 · 专注
+spell:blight,法术,枯萎术,德鲁伊 / 术士 / 邪术师 / 法师,战术,1,豁免失败时扣血及记录,Blight · 4
+spell:blindness-deafness,法术,目盲耳聋术,吟游诗人 / 牧师 / 术士 / 法师,战术,1,低豁免触发 blinded,Blindness/Deafness · 2
+spell:blink,法术,闪现术,术士 / 法师 / 奇械师,战术,2,回合结束进入异位面，下一回合返回 / 状态附加与持续时间,Blink · 3
+spell:blur,法术,朦胧术,术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Blur · 2 · 专注
+spell:branding-smite,法术,印记斩,圣武士,战术,1,首次命中光耀追加与移除隐形,Branding Smite · 2 · 专注
+spell:burning-hands,法术,燃烧之手,术士 / 法师,战术,1,豁免失败时扣血及记录,Burning Hands · 1
+spell:call-lightning,法术,召雷术,德鲁伊,战术,1,创建地图区域及解除专注清理,Call Lightning · 3 · 专注
+spell:calm-emotions,法术,安定心神,吟游诗人 / 牧师,战术,1,平抑恐慌，专注中断恢复恐慌,Calm Emotions · 2 · 专注
+spell:chain-lightning,法术,连锁闪电,术士 / 法师,战术,1,豁免失败时扣血及记录,Chain Lightning · 6
+spell:charm-person,法术,魅惑人类,吟游诗人 / 德鲁伊 / 术士 / 邪术师 / 法师,战术,1,低豁免触发 charmed,Charm Person · 1
+spell:chill-touch,法术,冻寒之触,术士 / 邪术师 / 法师,战术,1,攻击命中、生命下降及动作消耗,Chill Touch · 戏法
+spell:circle-of-death,法术,死亡法阵,术士 / 邪术师 / 法师,战术,1,豁免失败时扣血及记录,Circle of Death · 6
+spell:clairvoyance,法术,鹰眼术,吟游诗人 / 牧师 / 术士 / 法师,资源,0,,Clairvoyance · 3 · 专注
+spell:clone,法术,克隆术,法师,查阅,0,,Clone · 8
+spell:cloudkill,法术,死云术,术士 / 法师,战术,1,创建地图区域及解除专注清理,Cloudkill · 5 · 专注
+spell:color-spray,法术,七彩喷射,术士 / 法师,战术,1,生命池使低血量敌人目盲,Color Spray · 1
+spell:command,法术,命令术,牧师 / 圣武士,战术,1,伏地并且只跳过一个回合,Command · 1
+spell:commune,法术,通神术,牧师,资源,0,,Commune · 5
+spell:commune-with-nature,法术,问道自然,德鲁伊 / 游侠,资源,0,,Commune With Nature · 5
+spell:comprehend-languages,法术,通晓语言,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,记录通晓语言持续一小时，无需专注,Comprehend Languages · 1
+spell:compulsion,法术,强迫术,吟游诗人,查阅,0,,Compulsion · 4 · 专注
+spell:cone-of-cold,法术,寒冰锥,术士 / 法师,战术,1,豁免失败时扣血及记录,Cone of Cold · 5
+spell:confusion,法术,困惑术,吟游诗人 / 德鲁伊 / 术士 / 法师,战术,1,困惑中停止行动，成功豁免恢复,Confusion · 4 · 专注
+spell:conjure-animals,法术,召唤动物,德鲁伊 / 游侠,查阅,0,,Conjure Animals · 3 · 专注
+spell:conjure-celestial,法术,召唤天界生物,牧师,查阅,0,,Conjure Celestial · 7 · 专注
+spell:conjure-elemental,法术,召唤元素,德鲁伊 / 法师,查阅,0,,Conjure Elemental · 5 · 专注
+spell:conjure-fey,法术,召唤精类,德鲁伊 / 邪术师,查阅,0,,Conjure Fey · 6 · 专注
+spell:conjure-minor-elementals,法术,召唤次级元素,德鲁伊 / 法师,查阅,0,,Conjure Minor Elementals · 4 · 专注
+spell:conjure-woodland-beings,法术,召唤林地卫士,德鲁伊 / 游侠,查阅,0,,Conjure Woodland Beings · 4 · 专注
+spell:contact-other-plane,法术,异界探知,邪术师 / 法师,查阅,0,,Contact Other Plane · 5
+spell:contagion,法术,传染术,牧师 / 德鲁伊,战术,1,接触命中后中毒，三次成功豁免消除,Contagion · 5
+spell:contingency,法术,触发术,法师,查阅,0,,Contingency · 6
+spell:continual-flame,法术,不灭明焰,牧师 / 法师 / 奇械师,查阅,0,,Continual Flame · 2 · 消耗 红宝石粉 50 gp
+spell:control-water,法术,操控水位,牧师 / 德鲁伊 / 法师,查阅,0,,Control Water · 4 · 专注
+spell:control-weather,法术,操控天气,牧师 / 德鲁伊 / 法师,查阅,0,,Control Weather · 8 · 专注
+spell:counterspell,法术,法术反制,术士 / 邪术师 / 法师,查阅,0,,Counterspell · 3
+spell:create-food-and-water,法术,造粮术,牧师 / 德鲁伊 / 圣武士 / 奇械师,资源,0,,Create Food and Water · 3
+spell:create-undead,法术,唤起死灵,牧师 / 邪术师 / 法师,查阅,0,,Create Undead · 6
+spell:create-or-destroy-water,法术,造水或枯水术,牧师 / 德鲁伊,资源,0,,Create or Destroy Water · 1
+spell:creation,法术,造物术,术士 / 法师 / 奇械师,查阅,0,,Creation · 5
+spell:cure-wounds,法术,疗伤术,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 游侠 / 奇械师,战术,1,治疗、生物距离和一环消耗,Cure Wounds · 1
+spell:dancing-lights,法术,舞光术,吟游诗人 / 术士 / 法师 / 奇械师,资源,0,,Dancing Lights · 戏法 · 专注
+spell:darkness,法术,黑暗术,术士 / 邪术师 / 法师,战术,1,创建地图区域及解除专注清理,Darkness · 2 · 专注
+spell:darkvision,法术,黑暗视觉,德鲁伊 / 游侠 / 术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Darkvision · 2
+spell:daylight,法术,昼明术,牧师 / 德鲁伊 / 圣武士 / 游侠 / 术士,资源,0,,Daylight · 3
+spell:death-ward,法术,防死护咒,牧师 / 圣武士,战术,1,首次致命伤保留1HP,Death Ward · 4
+spell:delayed-blast-fireball,法术,延迟爆裂火球,术士 / 法师,查阅,0,,Delayed Blast Fireball · 7 · 专注
+spell:demiplane,法术,半位面,邪术师 / 法师,查阅,0,,Demiplane · 8
+spell:detect-evil-and-good,法术,侦测善恶,牧师 / 圣武士,资源,0,,Detect Evil and Good · 1 · 专注
+spell:detect-magic,法术,侦测魔法,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 游侠 / 术士 / 法师 / 奇械师,战术,1,侦测附近生物上的法术灵光,Detect Magic · 1 · 专注
+spell:detect-poison-and-disease,法术,侦测毒性和疾病,牧师 / 德鲁伊 / 圣武士 / 游侠,资源,0,,Detect Poison and Disease · 1 · 专注
+spell:detect-thoughts,法术,侦测思想,吟游诗人 / 术士 / 法师,资源,0,,Detect Thoughts · 2 · 专注
+spell:dimension-door,法术,任意门,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,传送不花移动力,Dimension Door · 4
+spell:disguise-self,法术,易容术,吟游诗人 / 术士 / 法师 / 奇械师,资源,0,,Disguise Self · 1
+spell:disintegrate,法术,解离术,术士 / 法师,战术,1,豁免失败时扣血及记录,Disintegrate · 6
+spell:dispel-evil-and-good,法术,反制善恶,牧师 / 圣武士,战术,1,不死生物攻击有劣势,Dispel Evil and Good · 5 · 专注
+spell:dispel-magic,法术,解除魔法,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 术士 / 邪术师 / 法师 / 奇械师,战术,1,低环解除、高环检定失败保留,Dispel Magic · 3
+spell:divination,法术,预言术,德鲁伊,资源,0,,Divination · 4
+spell:divine-favor,法术,神恩,圣武士,战术,1,状态附加与持续时间,Divine Favor · 1 · 专注
+spell:divine-word,法术,神圣之言,牧师,战术,1,20 HP 立即死亡，21 HP 震慑,Divine Word · 7
+spell:dominate-beast,法术,支配野兽,德鲁伊 / 术士,战术,1,豁免失败魅惑，记录来源与解除专注,Dominate Beast · 4 · 专注
+spell:dominate-monster,法术,支配怪物,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,豁免失败魅惑，记录来源与解除专注,Dominate Monster · 8 · 专注
+spell:dominate-person,法术,支配人类,吟游诗人 / 术士 / 法师,战术,1,低豁免触发 charmed,Dominate Person · 5 · 专注
+spell:dream,法术,托梦,吟游诗人 / 邪术师 / 法师,查阅,0,,Dream · 5
+spell:druidcraft,法术,德鲁伊伎俩,德鲁伊,资源,0,,Druidcraft · 戏法
+spell:earthquake,法术,地震术,牧师 / 德鲁伊 / 术士,查阅,0,,Earthquake · 8 · 专注
+spell:eldritch-blast,法术,魔能爆,邪术师,战术,1,攻击命中、生命下降及动作消耗,Eldritch Blast · 戏法
+spell:enhance-ability,法术,属性强化,吟游诗人 / 牧师 / 德鲁伊 / 术士 / 奇械师,战术,1,体质强化临时生命与结束,Enhance Ability · 2 · 专注
+spell:enlarge-reduce,法术,变巨或缩小,术士 / 法师 / 奇械师,战术,1,缩小体型与武器减伤,Enlarge/Reduce · 2 · 专注
+spell:entangle,法术,纠缠术,德鲁伊,战术,1,低豁免触发 restrained,Entangle · 1 · 专注
+spell:enthrall,法术,注目术,吟游诗人 / 邪术师,战术,1,听不见的生物不受影响,Enthrall · 2
+spell:etherealness,法术,以太化,吟游诗人 / 牧师 / 术士 / 邪术师 / 法师,战术,1,跨位面无法交互，结束后可交互,Etherealness · 7
+spell:expeditious-retreat,法术,脚底抹油,术士 / 邪术师 / 法师 / 奇械师,战术,1,耗附赠动作并保留主动作和专注,Expeditious Retreat · 1 · 专注
+spell:eyebite,法术,魔眼术,吟游诗人 / 术士 / 邪术师 / 法师,查阅,0,,Eyebite · 6 · 专注
+spell:fabricate,法术,鬼斧神工,法师 / 奇械师,查阅,0,,Fabricate · 4
+spell:faerie-fire,法术,妖火术,德鲁伊 / 奇械师,战术,1,豁免失败显形，结束专注后移除,Faerie Fire · 1 · 专注
+spell:faithful-hound,法术,忠犬术,法师,查阅,0,,Faithful Hound · 4
+spell:false-life,法术,虚假生命,术士 / 法师 / 奇械师,战术,1,临时生命值吸收伤害,False Life · 1
+spell:fear,法术,恐惧术,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,低豁免触发 frightened,Fear · 3 · 专注
+spell:feather-fall,法术,羽落术,吟游诗人 / 术士 / 法师 / 奇械师,查阅,0,,Feather Fall · 1
+spell:feeblemind,法术,弱智术,吟游诗人 / 德鲁伊 / 邪术师 / 法师,战术,1,心灵伤害与智力魅力变为 1,Feeblemind · 8
+spell:find-familiar,法术,获得魔宠,法师,查阅,0,,Find Familiar · 1 · 消耗 香料与炭 10 gp
+spell:find-steed,法术,寻获坐骑,圣武士,查阅,0,,Find Steed · 2
+spell:find-traps,法术,寻找陷阱,牧师 / 德鲁伊 / 游侠,资源,0,,Find Traps · 2
+spell:find-the-path,法术,寻路术,吟游诗人 / 牧师 / 德鲁伊,查阅,0,,Find the Path · 6 · 专注
+spell:finger-of-death,法术,死亡一指,术士 / 邪术师 / 法师,战术,1,豁免失败时扣血及记录,Finger of Death · 7
+spell:fire-bolt,法术,火焰箭,术士 / 法师 / 奇械师,战术,1,命中时火焰伤害,Fire Bolt · 戏法
+spell:fire-shield,法术,火焰护盾,法师,战术,1,状态附加与持续时间,Fire Shield · 4
+spell:fire-storm,法术,火焰风暴,牧师 / 德鲁伊 / 术士,战术,1,火焰覆盖友军并共用伤害骰,Fire Storm · 7
+spell:fireball,法术,火球术,术士 / 法师,战术,1,20 尺内火伤，范围外不受伤,Fireball · 3
+spell:flame-blade,法术,火焰刀,德鲁伊,战术,1,附赠施放后用动作进行火焰刀攻击,Flame Blade · 2 · 专注
+spell:flame-strike,法术,焰击术,牧师,战术,1,豁免失败时扣血及记录,Flame Strike · 5
+spell:flaming-sphere,法术,炽焰法球,德鲁伊 / 法师,战术,1,创建地图区域及解除专注清理,Flaming Sphere · 2 · 专注
+spell:flesh-to-stone,法术,石化术,邪术师 / 法师,战术,2,束缚后累计三次失败转石化，提前断专注恢复 / 维持满一分钟后永久石化，复原术可解除,Flesh to Stone · 6 · 专注
+spell:floating-disk,法术,浮碟术,法师,资源,0,,Floating Disk · 1
+spell:fly,法术,飞行术,术士 / 邪术师 / 法师 / 奇械师,战术,1,飞行速度 60 尺及专注结束,Fly · 3 · 专注
+spell:fog-cloud,法术,云雾术,德鲁伊 / 游侠 / 术士 / 法师,战术,1,创建地图区域及解除专注清理,Fog Cloud · 1 · 专注
+spell:forbiddance,法术,禁制术,牧师,查阅,0,,Forbiddance · 6
+spell:forcecage,法术,力场牢笼,吟游诗人 / 邪术师 / 法师,查阅,0,,Forcecage · 7
+spell:foresight,法术,预警术,吟游诗人 / 德鲁伊 / 邪术师 / 法师,战术,1,预警给予豁免优势,Foresight · 9
+spell:freedom-of-movement,法术,行动自如,吟游诗人 / 牧师 / 德鲁伊 / 游侠 / 奇械师,战术,1,状态附加与持续时间,Freedom of Movement · 4
+spell:freezing-sphere,法术,冰封法球,法师,战术,1,豁免失败时扣血及记录,Freezing Sphere · 6
+spell:gaseous-form,法术,气化形体,术士 / 邪术师 / 法师,战术,1,速度、物理抗性和禁止施法,Gaseous Form · 3 · 专注
+spell:gate,法术,异界之门,牧师 / 术士 / 法师,查阅,0,,Gate · 9 · 专注
+spell:geas,法术,指使术,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 法师,战术,1,指令魅惑、违令伤害每日一次及解除,Geas · 5
+spell:gentle-repose,法术,遗体防腐术,牧师 / 法师,资源,0,,Gentle Repose · 2
+spell:giant-insect,法术,巨虫术,德鲁伊,查阅,0,,Giant Insect · 4 · 专注
+spell:glibness,法术,花言巧语,吟游诗人 / 邪术师,战术,1,魅力检定下限为 15,Glibness · 8
+spell:globe-of-invulnerability,法术,法术无效结界,术士 / 法师,战术,1,固定结界阻挡外界低环法术,Globe of Invulnerability · 6 · 专注
+spell:glyph-of-warding,法术,守卫刻纹,吟游诗人 / 牧师 / 法师 / 奇械师,查阅,0,,Glyph of Warding · 3
+spell:goodberry,法术,神莓术,德鲁伊 / 游侠,战术,1,创造十颗神莓,Goodberry · 1
+spell:grease,法术,油腻术,法师 / 奇械师,战术,1,低豁免触发 prone,Grease · 1
+spell:greater-invisibility,法术,高等隐形术,吟游诗人 / 术士 / 法师,战术,1,低豁免触发 invisible,Greater Invisibility · 4 · 专注
+spell:greater-restoration,法术,高等复原术,吟游诗人 / 牧师 / 德鲁伊 / 奇械师,战术,1,耗粉并只消除一级力竭,Greater Restoration · 5 · 消耗 钻石粉 100 gp
+spell:guardian-of-faith,法术,信仰守卫,牧师,查阅,0,,Guardian of Faith · 4
+spell:guards-and-wards,法术,看守与结界,吟游诗人 / 法师,查阅,0,,Guards and Wards · 6
+spell:guidance,法术,神导术,牧师 / 德鲁伊 / 奇械师,战术,1,状态附加与持续时间,Guidance · 戏法 · 专注
+spell:guiding-bolt,法术,曳光弹,牧师,战术,1,攻击命中、生命下降及动作消耗,Guiding Bolt · 1
+spell:gust-of-wind,法术,造风术,德鲁伊 / 术士 / 法师,查阅,0,,Gust of Wind · 2 · 专注
+spell:hallow,法术,圣居术,牧师,查阅,0,,Hallow · 5
+spell:hallucinatory-terrain,法术,幻景,吟游诗人 / 德鲁伊 / 邪术师 / 法师,查阅,0,,Hallucinatory Terrain · 4
+spell:harm,法术,重伤术,牧师,战术,1,豁免失败时扣血及记录,Harm · 6
+spell:haste,法术,加速术,术士 / 法师 / 奇械师,战术,1,AC、速度、专注终止后迟滞,Haste · 3 · 专注
+spell:heal,法术,医疗术,牧师 / 德鲁伊,战术,1,治疗及生命上限,Heal · 6
+spell:healing-word,法术,治愈真言,吟游诗人 / 牧师 / 德鲁伊,战术,1,附赠治疗,Healing Word · 1
+spell:heat-metal,法术,灼热金属,吟游诗人 / 德鲁伊 / 奇械师,战术,1,金属装备检查、首次及后续加热,Heat Metal · 2 · 专注
+spell:hellish-rebuke,法术,炼狱叱喝,邪术师,查阅,0,,Hellish Rebuke · 1
+spell:heroes-feast,法术,英雄宴,牧师 / 德鲁伊,战术,1,生命上限和免疫生效，结束时移除,Heroes' Feast · 6 · 消耗 镶宝石的碗 1000 gp
+spell:heroism,法术,英雄气概,吟游诗人 / 圣武士,战术,1,临时生命和免疫恐慌,Heroism · 1 · 专注
+spell:hideous-laughter,法术,狂笑术,吟游诗人 / 法师,战术,1,低豁免触发 incapacitated,Hideous Laughter · 1 · 专注
+spell:hold-monster,法术,怪物定身术,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,低豁免触发 paralyzed,Hold Monster · 5 · 专注
+spell:hold-person,法术,人类定身术,吟游诗人 / 牧师 / 德鲁伊 / 术士 / 邪术师 / 法师,战术,1,人形限制、麻痹及专注清除,Hold Person · 2 · 专注
+spell:holy-aura,法术,神圣灵光,牧师,战术,1,友方获得光环、敌人攻击劣势,Holy Aura · 8 · 专注
+spell:hunters-mark,法术,猎人印记,游侠,战术,1,状态附加与持续时间,Hunter's Mark · 1 · 专注
+spell:hypnotic-pattern,法术,催眠图纹,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,低豁免触发 incapacitated,Hypnotic Pattern · 3 · 专注
+spell:ice-storm,法术,冰风暴,德鲁伊 / 术士 / 法师,战术,1,豁免失败时扣血及记录,Ice Storm · 4
+spell:identify,法术,鉴定术,吟游诗人 / 法师 / 奇械师,查阅,0,,Identify · 1
+spell:illusory-script,法术,迷幻手稿,吟游诗人 / 邪术师 / 法师,资源,0,,Illusory Script · 1
+spell:imprisonment,法术,禁锢术,邪术师 / 法师,查阅,0,,Imprisonment · 9
+spell:incendiary-cloud,法术,焚云术,术士 / 法师,战术,1,创建地图区域及解除专注清理,Incendiary Cloud · 8 · 专注
+spell:inflict-wounds,法术,造成伤口,牧师,战术,1,攻击命中、生命下降及动作消耗,Inflict Wounds · 1
+spell:insect-plague,法术,疫病虫群,牧师 / 德鲁伊 / 术士,战术,1,豁免失败时扣血及记录,Insect Plague · 5 · 专注
+spell:instant-summons,法术,即刻召唤,法师,查阅,0,,Instant Summons · 6
+spell:invisibility,法术,隐形术,吟游诗人 / 术士 / 邪术师 / 法师 / 奇械师,战术,1,施法后隐形解除,Invisibility · 2 · 专注
+spell:irresistible-dance,法术,迷舞术,吟游诗人 / 法师,战术,1,无需初始豁免，定身并使攻击者获优势,Irresistible Dance · 6 · 专注
+spell:jump,法术,跳跃术,德鲁伊 / 游侠 / 术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Jump · 1
+spell:knock,法术,敲击术,吟游诗人 / 术士 / 法师,资源,0,,Knock · 2
+spell:legend-lore,法术,通晓传奇,吟游诗人 / 牧师 / 法师,查阅,0,,Legend Lore · 5 · 消耗 熏香 250 gp
+spell:lesser-restoration,法术,次级复原术,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 游侠 / 奇械师,战术,1,只解除单个状态,Lesser Restoration · 2
+spell:levitate,法术,浮空术,术士 / 法师 / 奇械师,战术,1,体质豁免失败后限制地面移动,Levitate · 2 · 专注
+spell:light,法术,光亮术,吟游诗人 / 牧师 / 术士 / 法师 / 奇械师,资源,0,,Light · 戏法
+spell:lightning-bolt,法术,闪电束,术士 / 法师,战术,1,豁免失败时扣血及记录,Lightning Bolt · 3
+spell:locate-animals-or-plants,法术,动植物定位术,吟游诗人 / 德鲁伊 / 游侠,资源,0,,Locate Animals or Plants · 2
+spell:locate-creature,法术,生物定位术,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 游侠 / 法师,资源,0,,Locate Creature · 4 · 专注
+spell:locate-object,法术,物件定位术,吟游诗人 / 牧师 / 德鲁伊 / 圣武士 / 游侠 / 法师,资源,0,,Locate Object · 2 · 专注
+spell:longstrider,法术,大步奔行,吟游诗人 / 德鲁伊 / 游侠 / 法师 / 奇械师,战术,1,状态附加与持续时间,Longstrider · 1
+spell:mage-armor,法术,法师护甲,术士 / 法师,战术,1,状态附加与持续时间,Mage Armor · 1
+spell:mage-hand,法术,法师之手,吟游诗人 / 术士 / 邪术师 / 法师 / 奇械师,资源,0,,Mage Hand · 戏法
+spell:magic-circle,法术,防护法阵,牧师 / 圣武士 / 邪术师 / 法师,查阅,0,,Magic Circle · 3
+spell:magic-jar,法术,魔魂壶,法师,查阅,0,,Magic Jar · 6
+spell:magic-missile,法术,魔法飞弹,术士 / 法师,战术,1,一环飞弹 3 枚，法术位与动作各一次,Magic Missile · 1
+spell:magic-mouth,法术,魔嘴术,吟游诗人 / 法师 / 奇械师,资源,0,,Magic Mouth · 2 · 消耗 蜂巢与玉粉 10 gp
+spell:magic-weapon,法术,魔化武器,圣武士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Magic Weapon · 2 · 专注
+spell:magnificent-mansion,法术,豪宅术,吟游诗人 / 法师,查阅,0,,Magnificent Mansion · 7
+spell:major-image,法术,高等幻影,吟游诗人 / 术士 / 邪术师 / 法师,资源,0,,Major Image · 3 · 专注
+spell:mass-cure-wounds,法术,群体疗伤术,吟游诗人 / 牧师 / 德鲁伊,战术,1,治疗及生命上限,Mass Cure Wounds · 5
+spell:mass-heal,法术,群体医疗术,牧师,战术,1,治疗及生命上限,Mass Heal · 9
+spell:mass-healing-word,法术,群体治疗真言,牧师,战术,1,治疗及生命上限,Mass Healing Word · 3
+spell:mass-suggestion,法术,群体暗示术,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,豁免失败魅惑，记录来源与解除专注,Mass Suggestion · 6
+spell:maze,法术,迷宫术,法师,战术,1,无首次豁免、专注恢复,Maze · 8 · 专注
+spell:meld-into-stone,法术,融身入石,牧师,查阅,0,,Meld Into Stone · 3
+spell:mending,法术,修复术,牧师 / 吟游诗人 / 德鲁伊 / 术士 / 法师 / 奇械师,资源,0,,Mending · 戏法
+spell:message,法术,传讯术,吟游诗人 / 术士 / 法师 / 奇械师,资源,0,,Message · 戏法
+spell:meteor-swarm,法术,流星爆,术士 / 法师,战术,1,四个重叠落点仅结算一次,Meteor Swarm · 9
+spell:mind-blank,法术,心灵屏障,吟游诗人 / 法师,战术,1,状态附加与持续时间,Mind Blank · 8
+spell:minor-illusion,法术,次级幻影,吟游诗人 / 术士 / 邪术师 / 法师,资源,0,,Minor Illusion · 戏法
+spell:mirage-arcane,法术,海市蜃楼,吟游诗人 / 德鲁伊 / 法师,查阅,0,,Mirage Arcane · 7
+spell:mirror-image,法术,镜影术,术士 / 邪术师 / 法师,战术,1,三具分身持续十轮,Mirror Image · 2
+spell:mislead,法术,误导术,吟游诗人 / 法师,查阅,0,,Mislead · 5 · 专注
+spell:misty-step,法术,迷踪步,术士 / 邪术师 / 法师,战术,1,附赠传送，已占用格拒绝,Misty Step · 2
+spell:modify-memory,法术,修改记忆,吟游诗人 / 法师,战术,1,豁免失败魅惑，记录来源与解除专注,Modify Memory · 5 · 专注
+spell:moonbeam,法术,月华之光,德鲁伊,战术,1,创建地图区域及解除专注清理,Moonbeam · 2 · 专注
+spell:move-earth,法术,移土术,德鲁伊 / 术士 / 法师,查阅,0,,Move Earth · 6 · 专注
+spell:nondetection,法术,回避侦测,吟游诗人 / 游侠 / 法师,资源,0,,Nondetection · 3
+spell:pass-without-trace,法术,行动无踪,德鲁伊 / 游侠,战术,1,队友获得隐匿加持并随专注移除,Pass Without Trace · 2 · 专注
+spell:passwall,法术,穿墙术,法师,查阅,0,,Passwall · 5
+spell:phantasmal-killer,法术,魅影杀手,法师,战术,1,低豁免触发 frightened,Phantasmal Killer · 4 · 专注
+spell:phantom-steed,法术,魅影驹,法师,查阅,0,,Phantom Steed · 3
+spell:planar-ally,法术,异界盟誓,牧师,查阅,0,,Planar Ally · 6
+spell:planar-binding,法术,异界誓缚,吟游诗人 / 牧师 / 德鲁伊 / 法师,查阅,0,,Planar Binding · 5
+spell:plane-shift,法术,异界传送,牧师 / 德鲁伊 / 术士 / 邪术师 / 法师,查阅,0,,Plane Shift · 7
+spell:plant-growth,法术,植物滋长,吟游诗人 / 德鲁伊 / 游侠,查阅,0,,Plant Growth · 3
+spell:poison-spray,法术,毒气喷溅,术士 / 邪术师 / 法师 / 德鲁伊 / 奇械师,战术,1,豁免失败时扣血及记录,Poison Spray · 戏法
+spell:polymorph,法术,变形术,吟游诗人 / 德鲁伊 / 术士 / 法师,查阅,0,,Polymorph · 4 · 专注
+spell:power-word-kill,法术,律令死亡,吟游诗人 / 术士 / 邪术师 / 法师,战术,2,生命值边界 100 / 生命值边界 101,Power Word Kill · 9
+spell:power-word-stun,法术,律令震慑,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,低豁免触发 stunned,Power Word Stun · 8
+spell:prayer-of-healing,法术,治疗祷言,牧师,战术,1,治疗及生命上限,Prayer of Healing · 2
+spell:prestidigitation,法术,魔法伎俩,吟游诗人 / 术士 / 邪术师 / 法师 / 奇械师,资源,0,,Prestidigitation · 戏法
+spell:prismatic-spray,法术,虹光喷射,术士 / 法师,查阅,0,,Prismatic Spray · 7
+spell:prismatic-wall,法术,虹光法墙,法师,查阅,0,,Prismatic Wall · 9
+spell:private-sanctum,法术,私人圣所,法师,查阅,0,,Private Sanctum · 4
+spell:produce-flame,法术,燃火术,德鲁伊,战术,1,攻击命中、生命下降及动作消耗,Produce Flame · 戏法
+spell:programmed-illusion,法术,预置幻象,吟游诗人 / 法师,查阅,0,,Programmed Illusion · 6
+spell:project-image,法术,投影术,吟游诗人 / 法师,查阅,0,,Project Image · 7 · 专注
+spell:protection-from-energy,法术,防护能量伤害,牧师 / 德鲁伊 / 游侠 / 术士 / 法师 / 奇械师,战术,1,所选元素伤害减半，其他不变,Protection From Energy · 3 · 专注
+spell:protection-from-evil-and-good,法术,防护善恶,牧师 / 圣武士 / 邪术师 / 法师,战术,1,仅异界指定类型攻击劣势,Protection from Evil and Good · 1 · 专注
+spell:protection-from-poison,法术,防护毒素,牧师 / 德鲁伊 / 圣武士 / 游侠 / 奇械师,战术,1,状态附加与持续时间,Protection from Poison · 2
+spell:purify-food-and-drink,法术,净化饮食,牧师 / 德鲁伊 / 圣武士 / 奇械师,资源,0,,Purify Food and Drink · 1
+spell:raise-dead,法术,死者复活,吟游诗人 / 牧师 / 圣武士,战术,1,非战斗复活，检查材料、生命值与复活惩罚,Raise Dead · 5 · 消耗 钻石 500 gp
+spell:ray-of-enfeeblement,法术,衰弱射线,邪术师 / 法师,战术,1,命中后目标回合结束成功豁免解除,Ray of Enfeeblement · 2 · 专注
+spell:ray-of-frost,法术,冷冻射线,术士 / 法师 / 奇械师,战术,1,攻击命中、生命下降及动作消耗,Ray of Frost · 戏法
+spell:regenerate,法术,再生术,吟游诗人 / 牧师 / 德鲁伊,战术,1,治疗及生命上限,Regenerate · 7
+spell:reincarnate,法术,转生术,德鲁伊,查阅,0,,Reincarnate · 5 · 消耗 稀有油膏 1000 gp
+spell:remove-curse,法术,移除诅咒,牧师 / 圣武士 / 邪术师 / 法师,战术,1,解除降咒,Remove Curse · 3
+spell:resilient-sphere,法术,弹力法球,法师 / 奇械师,战术,1,大型以下隔离、超大型拒绝,Resilient Sphere · 4 · 专注
+spell:resistance,法术,提升抗力,牧师 / 德鲁伊 / 奇械师,战术,1,状态附加与持续时间,Resistance · 戏法 · 专注
+spell:resurrection,法术,复生术,吟游诗人 / 牧师,战术,1,非战斗复活，检查材料、生命值与复活惩罚,Resurrection · 7 · 消耗 钻石 1000 gp
+spell:reverse-gravity,法术,反重力,德鲁伊 / 术士 / 法师,查阅,0,,Reverse Gravity · 7 · 专注
+spell:revivify,法术,回生术,牧师 / 圣武士 / 奇械师,战术,3,死后第十轮消耗300gp，恢复1HP并重置死亡豁免 / 时限不符，不扣行动、法术位、钻石 / 材料不符，不扣行动、法术位、钻石,Revivify · 3 · 消耗 钻石 300 gp
+spell:rope-trick,法术,魔绳术,法师,查阅,0,,Rope Trick · 2
+spell:sacred-flame,法术,圣火术,牧师,战术,1,豁免失败时扣血及记录,Sacred Flame · 戏法
+spell:sanctuary,法术,庇护术,牧师 / 奇械师,战术,1,状态附加与持续时间,Sanctuary · 1
+spell:scorching-ray,法术,灼热射线,术士 / 法师,战术,1,攻击命中、生命下降及动作消耗,Scorching Ray · 2
+spell:scrying,法术,探知术,吟游诗人 / 牧师 / 德鲁伊 / 邪术师 / 法师,查阅,0,,Scrying · 5 · 专注
+spell:secret-chest,法术,秘藏箱,法师,查阅,0,,Secret Chest · 4
+spell:see-invisibility,法术,识破隐形,吟游诗人 / 术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,See Invisibility · 2
+spell:seeming,法术,伪装术,吟游诗人 / 术士 / 法师,查阅,0,,Seeming · 5
+spell:sending,法术,短讯术,吟游诗人 / 牧师 / 法师,资源,0,,Sending · 3
+spell:sequester,法术,隐匿术,法师,查阅,0,,Sequester · 7
+spell:shapechange,法术,形体变化,德鲁伊 / 法师,查阅,0,,Shapechange · 9 · 专注
+spell:shatter,法术,粉碎音波,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,豁免失败时扣血及记录,Shatter · 2
+spell:shield,法术,护盾术,术士 / 法师,战术,1,反应提高 AC 并扣除法术位,Shield · 1
+spell:shield-of-faith,法术,虔诚护盾,牧师 / 圣武士,战术,1,专注与 AC 增减,Shield of Faith · 1 · 专注
+spell:shillelagh,法术,橡棍术,德鲁伊,战术,1,长棍附魔并消耗附赠动作,Shillelagh · 戏法
+spell:shocking-grasp,法术,电爪,术士 / 法师 / 奇械师,战术,1,攻击命中、生命下降及动作消耗,Shocking Grasp · 戏法
+spell:silence,法术,沉默术,吟游诗人 / 牧师 / 游侠,战术,1,创建地图区域及解除专注清理,Silence · 2 · 专注
+spell:silent-image,法术,无声幻影,吟游诗人 / 术士 / 法师,资源,0,,Silent Image · 1 · 专注
+spell:simulacrum,法术,拟像术,法师,查阅,0,,Simulacrum · 7
+spell:sleep,法术,睡眠术,吟游诗人 / 术士 / 法师,战术,1,睡眠优先最低生命值，受伤唤醒,Sleep · 1
+spell:sleet-storm,法术,冰雨暴,德鲁伊 / 术士 / 法师,战术,1,回合开始滑倒，区域遮蔽、困难地形,Sleet Storm · 3 · 专注
+spell:slow,法术,缓慢术,术士 / 法师,战术,1,速度减半、AC −2、禁止反应与结束豁免,Slow · 3 · 专注
+spell:spare-the-dying,法术,维生术,牧师 / 奇械师,战术,1,稳定濒死并移除失败计数,Spare the Dying · 戏法
+spell:speak-with-animals,法术,动物交谈,吟游诗人 / 德鲁伊 / 游侠,资源,0,,Speak with Animals · 1
+spell:speak-with-dead,法术,死者交谈,吟游诗人 / 牧师,资源,0,,Speak with Dead · 3
+spell:speak-with-plants,法术,植物交谈,吟游诗人 / 德鲁伊 / 游侠,资源,0,,Speak with Plants · 3
+spell:spider-climb,法术,蛛行术,术士 / 邪术师 / 法师 / 奇械师,战术,1,状态附加与持续时间,Spider Climb · 2 · 专注
+spell:spike-growth,法术,荆棘丛生,德鲁伊 / 游侠,战术,1,创建地图区域及解除专注清理,Spike Growth · 2 · 专注
+spell:spirit-guardians,法术,灵体卫士,牧师,战术,1,守卫范围内敌方回合开始受伤,Spirit Guardians · 3 · 专注
+spell:spiritual-weapon,法术,灵体武器,牧师,战术,1,攻击命中、生命下降及动作消耗,Spiritual Weapon · 2
+spell:stinking-cloud,法术,臭云术,吟游诗人 / 术士 / 法师,战术,1,创建地图区域及解除专注清理,Stinking Cloud · 3 · 专注
+spell:stone-shape,法术,塑石术,牧师 / 德鲁伊 / 法师 / 奇械师,查阅,0,,Stone Shape · 4
+spell:stoneskin,法术,石肤术,德鲁伊 / 游侠 / 术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Stoneskin · 4 · 专注
+spell:storm-of-vengeance,法术,复仇风暴,德鲁伊,查阅,0,,Storm of Vengeance · 9 · 专注
+spell:suggestion,法术,暗示术,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,豁免失败魅惑，记录来源与解除专注,Suggestion · 2 · 专注
+spell:sunbeam,法术,阳炎射线,德鲁伊 / 术士 / 法师,战术,1,直线伤害，目盲在施法者下次回合开始时结束,Sunbeam · 6 · 专注
+spell:sunburst,法术,阳炎爆,德鲁伊 / 术士 / 法师,战术,1,豁免失败时扣血及记录,Sunburst · 8
+spell:symbol,法术,徽记术,吟游诗人 / 牧师 / 法师,查阅,0,,Symbol · 7
+spell:telekinesis,法术,心灵遥控,术士 / 法师,查阅,0,,Telekinesis · 5 · 专注
+spell:telepathic-bond,法术,心灵联结,法师,查阅,0,,Telepathic Bond · 5
+spell:teleport,法术,传送术,吟游诗人 / 术士 / 法师,查阅,0,,Teleport · 7
+spell:teleportation-circle,法术,传送法阵,吟游诗人 / 术士 / 法师,查阅,0,,Teleportation Circle · 5
+spell:thaumaturgy,法术,奇术,牧师,资源,0,,Thaumaturgy · 戏法
+spell:thunderwave,法术,震波,吟游诗人 / 德鲁伊 / 术士 / 法师,战术,1,豁免失败时扣血及记录,Thunderwave · 1
+spell:time-stop,法术,时间停止,术士 / 法师,查阅,0,,Time Stop · 9
+spell:tiny-hut,法术,微型庇护所,吟游诗人 / 法师,资源,0,,Tiny Hut · 3
+spell:tongues,法术,巧言术,吟游诗人 / 牧师 / 术士 / 邪术师 / 法师,战术,1,状态附加与持续时间,Tongues · 3
+spell:transport-via-plants,法术,植物传送,德鲁伊,查阅,0,,Transport via Plants · 6
+spell:tree-stride,法术,树跃术,德鲁伊 / 游侠,查阅,0,,Tree Stride · 5 · 专注
+spell:true-polymorph,法术,完全变形术,吟游诗人 / 邪术师 / 法师,查阅,0,,True Polymorph · 9 · 专注
+spell:true-resurrection,法术,完全复生术,牧师 / 德鲁伊,战术,1,非战斗复活，检查材料、生命值与复活惩罚,True Resurrection · 9 · 消耗 圣水与钻石 25000 gp
+spell:true-seeing,法术,真知术,吟游诗人 / 牧师 / 术士 / 邪术师 / 法师,战术,1,消耗眼膏并获得真实视觉,True Seeing · 6 · 消耗 眼膏 25 gp
+spell:true-strike,法术,克敌机先,吟游诗人 / 术士 / 邪术师 / 法师,战术,1,锁定本回合目标并在下次攻击时解除专注,True Strike · 戏法 · 专注
+spell:unseen-servant,法术,隐形仆役,吟游诗人 / 邪术师 / 法师,资源,0,,Unseen Servant · 1
+spell:vampiric-touch,法术,吸血鬼之触,邪术师 / 法师,战术,1,攻击命中、生命下降及动作消耗,Vampiric Touch · 3 · 专注
+spell:vicious-mockery,法术,恶毒嘲笑,吟游诗人,战术,1,豁免失败时扣血及记录,Vicious Mockery · 戏法
+spell:wall-of-fire,法术,火墙术,德鲁伊 / 术士 / 法师,战术,1,热面方向、放置伤害与回合末伤害,Wall of Fire · 4 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:wall-of-force,法术,力场墙,法师,战术,2,阻挡寻路与跨墙攻击，专注解除后恢复 / 非法斜墙和占用不扣除法术位,Wall of Force · 5 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:wall-of-ice,法术,冰墙术,法师,战术,1,阻挡寻路与跨墙攻击，专注解除后恢复,Wall of Ice · 6 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:wall-of-stone,法术,石墙术,德鲁伊 / 术士 / 法师 / 奇械师,战术,1,阻挡寻路与跨墙攻击，专注解除后恢复,Wall of Stone · 5 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:wall-of-thorns,法术,棘墙术,德鲁伊,战术,1,放置伤害、穿行耗费与回合结束挥砍,Wall of Thorns · 6 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:warding-bond,法术,守护之链,牧师,战术,1,奇数伤害减半、分担和距离断开,Warding Bond · 2
+spell:water-breathing,法术,水下呼吸,德鲁伊 / 游侠 / 术士 / 法师 / 奇械师,战术,1,状态附加与持续时间,Water Breathing · 3
+spell:water-walk,法术,水上行走,牧师 / 德鲁伊 / 游侠 / 术士 / 奇械师,战术,1,状态附加与持续时间,Water Walk · 3
+spell:web,法术,蛛网术,术士 / 法师 / 奇械师,战术,1,创建地图区域及解除专注清理,Web · 2 · 专注
+spell:weird,法术,怪影杀手,法师,战术,1,恐慌和回合结束心灵伤害,Weird · 9 · 专注
+spell:wind-walk,法术,风行术,德鲁伊,战术,1,队员云化移动与施法限制,Wind Walk · 6
+spell:wind-wall,法术,风墙术,德鲁伊 / 游侠,战术,1,放置伤害与箭矢偏转,Wind Wall · 3 · 专注 · 选择起点和终点，限水平或垂直直墙
+spell:wish,法术,祈愿术,术士 / 法师,查阅,0,,Wish · 9
+spell:word-of-recall,法术,返真言,牧师,查阅,0,,Word of Recall · 6
+spell:zone-of-truth,法术,诚实之域,吟游诗人 / 牧师 / 圣武士,资源,0,,Zone of Truth · 2
+path:勇士,子职业,勇士,战士,部分,1,3 级起非魔法攻击 19 重击,等级 3 解锁
+path:战斗大师,子职业,战斗大师,战士,部分,1,绊摔消耗、击倒和伤害,等级 3 解锁
+path:奥法骑士,子职业,奥法骑士,战士,部分,1,三分之一施法进度，3 级 2 个一环位,等级 3 解锁
+path:奥术射手,子职业,奥术射手,战士,名称,0,,等级 3 解锁
+path:骑将,子职业,骑将,战士,名称,0,,等级 3 解锁
+path:武士,子职业,武士,战士,部分,1,优雅廷臣增加感知豁免熟练,斗志、优雅廷臣与豁免熟练
+path:灵能武士,子职业,灵能武士,战士,部分,0,,灵能打击
+path:符文骑士,子职业,符文骑士,战士,部分,1,巨人之力与每回合第一次额外伤害,巨人之力
+path:回音骑士,子职业,回音骑士,战士,名称,0,,等级 3 解锁
+path:紫龙骑士,子职业,紫龙骑士,战士,部分,1,回气鼓舞队友,振奋战吼
+path:盗贼,子职业,盗贼,游荡者,部分,0,,等级 3 解锁
+path:刺客,子职业,刺客,游荡者,部分,0,,首轮先手优势
+path:诡术师,子职业,诡术师,游荡者,部分,1,3 级习得法师之手与三戏法,等级 3 解锁
+path:剑客,子职业,剑客,游荡者,部分,1,先攻魅力加值,等级 3 解锁
+path:谋士,子职业,谋士,游荡者,部分,1,30 尺内附赠协助，保留动作,附赠协助
+path:斥候,子职业,斥候,游荡者,部分,1,自然和求生双倍熟练,自然与求生专精
+path:洞察者,子职业,洞察者,游荡者,部分,0,,洞察弱点
+path:魂刃,子职业,魂刃,游荡者,名称,0,,等级 3 解锁
+path:魅影,子职业,魅影,游荡者,名称,0,,等级 3 解锁
+path:生命,子职业,生命,牧师,部分,1,一环治疗加 3 且祝福始终准备,额外法术
+path:光明,子职业,光明,牧师,部分,1,守御闪光消耗反应,强效施法、守御闪光、额外法术
+path:知识,子职业,知识,牧师,部分,0,,强效施法、额外法术
+path:自然,子职业,自然,牧师,部分,0,,额外法术
+path:风暴,子职业,风暴,牧师,部分,0,,额外法术
+path:诡术,子职业,诡术,牧师,部分,0,,额外法术
+path:战争,子职业,战争,牧师,部分,0,,额外法术
+path:死亡,子职业,死亡,牧师,部分,0,,神圣打击
+path:奥秘,子职业,奥秘,牧师,部分,0,,强效施法
+path:锻造,子职业,锻造,牧师,部分,0,,重甲加值、火焰抗性、神圣打击
+path:坟墓,子职业,坟墓,牧师,部分,0,,强效施法、死亡之环
+path:秩序,子职业,秩序,牧师,部分,0,,神圣打击
+path:和平,子职业,和平,牧师,部分,1,鼓舞联结每回合仅一次,鼓舞联结
+path:暮光,子职业,暮光,牧师,部分,1,警戒祝福下次先攻优势并消耗,神圣打击、暮光庇护
+path:塑能,子职业,塑能,法师,部分,0,,等级 2 解锁
+path:防护,子职业,防护,法师,部分,1,守御护盾先于本体吸收,奥术守御
+path:咒法,子职业,咒法,法师,部分,1,良性置换传送并消耗动作,良性置换·自身传送
+path:预言,子职业,预言,法师,部分,1,长休获得两枚预兆，替换一次且消耗,长休预兆骰（本人）
+path:惑控,子职业,惑控,法师,名称,0,,等级 2 解锁
+path:幻术,子职业,幻术,法师,部分,1,额外次级幻影,次级幻影
+path:死灵,子职业,死灵,法师,部分,1,本回合第一次非死灵法术击杀恢复两倍环级,死亡收割
+path:变化,子职业,变化,法师,部分,1,速度之石加 10 尺,变化师之石 · 速度
+path:剑咏,子职业,剑咏,法师,部分,1,额外攻击解锁临界值,剑歌
+path:战争魔法,子职业,战争魔法,法师,部分,0,,先攻加值
+path:书士,子职业,书士,法师,名称,0,,等级 2 解锁
+path:时间魔法,子职业,时间魔法,法师,部分,1,先攻智力加值,先攻
+path:引力魔法,子职业,引力魔法,法师,名称,0,,等级 2 解锁
+path:狂战士,子职业,狂战士,野蛮人,部分,5,狂乱结束增加一级力竭 / 狂暴压制已有恐慌并阻止新魅惑 / 威吓延续到使用者下回合结束 / 威吓豁免成功后 24 小时免疫 / 邻格受伤反击，保留自身动作,狂乱与力竭
+path:图腾战士,子职业,图腾战士,野蛮人,名称,0,,等级 3 解锁
+path:先祖守卫,子职业,先祖守卫,野蛮人,部分,1,狂暴仅首名目标标记,先祖守护
+path:风暴先驱,子职业,风暴先驱,野蛮人,名称,0,,等级 3 解锁
+path:狂热者,子职业,狂热者,野蛮人,部分,0,,神圣狂怒
+path:野兽,子职业,野兽,野蛮人,部分,1,兽爪伤害骰,狂暴爪击
+path:狂野魔法,子职业,狂野魔法,野蛮人,部分,1,魔法感知消耗次数,魔法感知
+path:战狂,子职业,战狂,野蛮人,名称,0,,等级 3 解锁
+path:巨人,子职业,巨人,野蛮人,部分,1,狂暴触及多 5 尺,体型与触及
+path:逸闻,子职业,逸闻,吟游诗人,部分,2,言语切割消耗反应与一次激励，耳聋免疫 / 卓越技艺只在有机会补足的主动检定消耗激励,言语切割（削弱攻击检定）、卓越技艺
+path:勇气,子职业,勇气,吟游诗人,部分,1,额外攻击解锁临界值,额外攻击
+path:魅惑,子职业,魅惑,吟游诗人,名称,0,,等级 3 解锁
+path:剑舞,子职业,剑舞,吟游诗人,部分,1,额外攻击解锁临界值,额外攻击
+path:低语,子职业,低语,吟游诗人,名称,0,,等级 3 解锁
+path:创造,子职业,创造,吟游诗人,名称,0,,等级 3 解锁
+path:雄辩,子职业,雄辩,吟游诗人,部分,1,游说检定下限为 10,银舌
+path:精魂,子职业,精魂,吟游诗人,名称,0,,等级 3 解锁
+path:大地,子职业,大地,德鲁伊,部分,0,,自然回想
+path:月亮,子职业,月亮,德鲁伊,部分,1,2 级允许 CR 1 无飞泳野兽,等级 2 解锁
+path:梦境,子职业,梦境,德鲁伊,部分,0,,夏日宫廷之抚
+path:牧人,子职业,牧人,德鲁伊,名称,0,,等级 2 解锁
+path:孢子,子职业,孢子,德鲁伊,部分,1,共生体消耗荒野形态并提供等级四倍临时生命,共生体
+path:星辰,子职业,星辰,德鲁伊,部分,1,星耀射手附赠攻击并消耗一次形态,星耀射手
+path:野火,子职业,野火,德鲁伊,名称,0,,等级 2 解锁
+path:散打,子职业,散打,武僧,部分,1,连击后目标敏捷豁免失败倒地,疾风连击后击倒
+path:暗影,子职业,暗影,武僧,名称,0,,等级 3 解锁
+path:四象,子职业,四象,武僧,名称,0,,等级 3 解锁
+path:长死,子职业,长死,武僧,部分,0,,触亡
+path:日魂,子职业,日魂,武僧,名称,0,,等级 3 解锁
+path:剑圣,子职业,剑圣,武僧,部分,0,,徒手格挡
+path:醉拳,子职业,醉拳,武僧,部分,1,连击后附赠撤离与移动,疾风连击后撤离
+path:慈悲,子职业,慈悲,武僧,部分,1,治疗 1 武艺骰加感知调整，耗气,医者之手
+path:星我,子职业,星我,武僧,名称,0,,等级 3 解锁
+path:升龙,子职业,升龙,武僧,名称,0,,等级 3 解锁
+path:奉献,子职业,奉献,圣武士,部分,1,7 级灵光免疫魅惑,额外法术
+path:远古,子职业,远古,圣武士,部分,1,7 级灵光法术伤害减半,抗魔灵光、额外法术
+path:复仇,子职业,复仇,圣武士,部分,0,,仇敌誓言、额外法术
+path:破誓,子职业,破誓,圣武士,名称,0,,等级 3 解锁
+path:王冠,子职业,王冠,圣武士,名称,0,,等级 3 解锁
+path:征服,子职业,征服,圣武士,部分,1,恐慌来源使目标速度为零,征服灵光
+path:救赎,子职业,救赎,圣武士,名称,0,,等级 3 解锁
+path:荣耀,子职业,荣耀,圣武士,部分,1,邻近队友移动加 10 尺,活力灵光
+path:守望,子职业,守望,圣武士,部分,1,先攻加守望者熟练,警戒灵光
+path:猎人,子职业,猎人,游侠,部分,1,巨像屠夫每回合一次,等级 3 解锁
+path:驯兽师,子职业,驯兽师,游侠,名称,0,,等级 3 解锁
+path:幽域追猎者,子职业,幽域追猎者,游侠,部分,0,,首轮移动、额外攻击与伤害
+path:异界行者,子职业,异界行者,游侠,部分,0,,位面战士
+path:怪物杀手,子职业,怪物杀手,游侠,部分,0,,杀手猎物
+path:妖精漫游者,子职业,妖精漫游者,游侠,部分,0,,恐怖打击
+path:群虫守卫,子职业,群虫守卫,游侠,名称,0,,等级 3 解锁
+path:龙兽守卫,子职业,龙兽守卫,游侠,名称,0,,等级 3 解锁
+path:龙族血脉,子职业,龙族血脉,术士,部分,0,,等级 1 解锁
+path:狂野魔法,子职业,狂野魔法,术士,部分,1,魔法感知消耗次数,魔法感知
+path:神圣之魂,子职业,神圣之魂,术士,部分,0,,失败豁免补 2d4
+path:暗影魔法,子职业,暗影魔法,术士,部分,1,3 级额外黑暗术,黑暗术
+path:风暴术法,子职业,风暴术法,术士,部分,0,,风暴之心
+path:异怪心智,子职业,异怪心智,术士,名称,0,,等级 1 解锁
+path:时钟之魂,子职业,时钟之魂,术士,名称,0,,等级 1 解锁
+path:月之魔法,子职业,月之魔法,术士,名称,0,,等级 1 解锁
+path:邪魔,子职业,邪魔,邪术师,部分,1,击倒获得临时生命,等级 1 解锁
+path:至高妖精,子职业,至高妖精,邪术师,部分,0,,等级 1 解锁
+path:旧日支配者,子职业,旧日支配者,邪术师,部分,0,,等级 1 解锁
+path:不朽者,子职业,不朽者,邪术师,名称,0,,等级 1 解锁
+path:天界,子职业,天界,邪术师,部分,0,,治愈之光（自疗）、治愈之光
+path:邪咒之刃,子职业,邪咒之刃,邪术师,部分,0,,魅力武器（起始单手近战）
+path:深海巨怪,子职业,深海巨怪,邪术师,名称,0,,等级 1 解锁
+path:巨灵,子职业,巨灵,邪术师,名称,0,,等级 1 解锁
+path:亡灵,子职业,亡灵,邪术师,名称,0,,等级 1 解锁
+path:炼金师,子职业,炼金师,奇械师,名称,0,,等级 3 解锁
+path:魔炮师,子职业,魔炮师,奇械师,名称,0,,等级 3 解锁
+path:战地匠师,子职业,战地匠师,奇械师,部分,1,额外攻击解锁临界值,额外攻击
+path:装甲师,子职业,装甲师,奇械师,部分,1,额外攻击解锁临界值,额外攻击
+race:人类,种族,人类,,基础,1,黑暗视觉距离 0 尺,属性与速度
+race:变体人类,种族,变体人类,,部分,0,,起始专长
+race:高等精灵,种族,高等精灵,,部分,2,睡眠术免疫 / 黑暗视觉距离 60 尺,魔法睡眠免疫、额外戏法、察觉熟练
+race:木精灵,种族,木精灵,,部分,2,睡眠术免疫 / 黑暗视觉距离 60 尺,魔法睡眠免疫、察觉熟练
+race:卓尔精灵,种族,卓尔精灵,,部分,3,睡眠术免疫 / 天生施法次数 · darkness / 黑暗视觉距离 120 尺,魔法睡眠免疫、察觉熟练、卓尔魔法
+race:丘陵矮人,种族,丘陵矮人,,部分,1,伤害抗性 poison 奇数向下取整,毒素抗性、矮人坚韧
+race:山地矮人,种族,山地矮人,,部分,1,伤害抗性 poison 奇数向下取整,毒素抗性
+race:轻足半身人,种族,轻足半身人,,部分,1,自然 1 重掷一次,幸运重掷
+race:强心半身人,种族,强心半身人,,部分,1,伤害抗性 poison 奇数向下取整,毒素抗性、幸运重掷
+race:森林侏儒,种族,森林侏儒,,部分,1,天生施法次数 · minor-illusion,部分魔法心智豁免优势、天生幻术师
+race:岩侏儒,种族,岩侏儒,,部分,1,工艺历史双倍熟练,部分魔法心智豁免优势
+race:半精灵,种族,半精灵,,部分,1,睡眠术免疫,魔法睡眠免疫、额外两项技能
+race:半兽人,种族,半兽人,,部分,2,黑暗视觉距离 60 尺 / 不屈耐力至 1 HP，每长休一次,凶蛮攻击、不屈耐力
+race:龙裔,种族,龙裔,,部分,1,十种祖先的元素与吐息形状,龙息、火焰抗性
+race:提夫林,种族,提夫林,,部分,2,伤害抗性 fire 奇数向下取整 / 天生施法次数 · darkness,火焰抗性、炼狱遗赠
+race:灰矮人,种族,灰矮人,,部分,3,伤害抗性 poison 奇数向下取整 / 天生施法次数 · enlarge-reduce / 黑暗视觉距离 120 尺,毒素抗性
+race:深地侏儒,种族,深地侏儒,,部分,2,天生施法次数 · disguise-self / 黑暗视觉距离 120 尺,部分魔法心智豁免优势
+race:幽灵智者半身人,种族,幽灵智者半身人,,部分,0,,幸运重掷
+race:莲登半身人,种族,莲登半身人,,部分,0,,幸运重掷
+race:海精灵,种族,海精灵,,部分,1,睡眠术免疫,魔法睡眠免疫、察觉熟练
+race:星界精灵,种族,星界精灵,,部分,1,睡眠术免疫,魔法睡眠免疫、察觉熟练、星光步
+race:苍白精灵,种族,苍白精灵,,部分,0,,魔法睡眠免疫、察觉熟练
+race:伊拉德林,种族,伊拉德林,,部分,1,睡眠术免疫,魔法睡眠免疫、察觉熟练、妖精步
+race:夏达凯,种族,夏达凯,,部分,2,伤害抗性 necrotic 奇数向下取整 / 睡眠术免疫,魔法睡眠免疫、察觉熟练、鸦后祝福
+race:鸦人,种族,鸦人,,基础,0,,属性与速度
+race:阿拉科克拉（鹰身人）,种族,阿拉科克拉（鹰身人）,,基础,0,,属性与速度
+race:枭人,种族,枭人,,基础,0,,属性与速度
+race:天使裔,种族,天使裔,,部分,1,伤害抗性 radiant 奇数向下取整,治愈之手
+race:守护天使裔,种族,守护天使裔,,部分,1,伤害抗性 radiant 奇数向下取整,治愈之手
+race:灾厄天使裔,种族,灾厄天使裔,,部分,1,伤害抗性 radiant 奇数向下取整,治愈之手
+race:堕落天使裔,种族,堕落天使裔,,部分,1,伤害抗性 radiant 奇数向下取整,治愈之手
+race:熊地精,种族,熊地精,,部分,1,黑暗视觉距离 60 尺,突袭与长肢
+race:地精,种族,地精,,部分,1,黑暗视觉距离 60 尺,灵巧逃脱
+race:大地精,种族,大地精,,基础,0,,属性与速度
+race:狗头人,种族,狗头人,,部分,0,,集群战术
+race:兽人,种族,兽人,,部分,1,肾上腺素迸发疾走和临时生命,肾上腺素迸发
+race:歌利亚,种族,歌利亚,,部分,1,伤害抗性 cold 奇数向下取整,石之坚韧
+race:菲尔伯格,种族,菲尔伯格,,部分,1,天生施法次数 · disguise-self,隐匿身形
+race:猫人,种族,猫人,,部分,2,黑暗视觉距离 60 尺 / 猫之敏捷移动翻倍,猫之敏捷
+race:蜥蜴人,种族,蜥蜴人,,部分,0,,天生护甲
+race:袁提纯血,种族,袁提纯血,,部分,1,伤害抗性 poison 奇数向下取整,毒素抗性、魔法抗性
+race:蛇人,种族,蛇人,,部分,1,伤害抗性 poison 奇数向下取整,毒素抗性、魔法抗性
+race:龟人,种族,龟人,,部分,1,缩壳和退出 AC 差值,天生护甲
+race:半人马,种族,半人马,,基础,0,,属性与速度
+race:牛头人,种族,牛头人,,基础,0,,属性与速度
+race:象人,种族,象人,,部分,0,,天生护甲
+race:狮族,种族,狮族,,基础,0,,属性与速度
+race:萨堤尔,种族,萨堤尔,,部分,0,,魔法抗性
+race:仙灵,种族,仙灵,,基础,1,天生施法次数 · faerie-fire,属性与速度
+race:兔人,种族,兔人,,部分,1,先攻加熟练,先攻熟练
+race:吉斯洋基人,种族,吉斯洋基人,,基础,1,天生施法次数 · misty-step,属性与速度
+race:吉斯泽雷人,种族,吉斯泽雷人,,基础,0,,属性与速度
+race:气元素裔,种族,气元素裔,,基础,2,伤害抗性 lightning 奇数向下取整 / 天生施法次数 · levitate,属性与速度
+race:土元素裔,种族,土元素裔,,基础,1,天生施法次数 · pass-without-trace,属性与速度
+race:火元素裔,种族,火元素裔,,部分,2,伤害抗性 fire 奇数向下取整 / 天生施法次数 · burning-hands,火焰抗性
+race:水元素裔,种族,水元素裔,,基础,2,伤害抗性 acid 奇数向下取整 / 天生施法次数 · water-walk,属性与速度
+race:战铸者,种族,战铸者,,部分,2,伤害抗性 poison 奇数向下取整 / 睡眠术免疫,毒素抗性、护甲加值
+race:变形怪,种族,变形怪,,基础,0,,属性与速度
+race:卡拉席塔,种族,卡拉席塔,,基础,0,,属性与速度
+race:兽化人,种族,兽化人,,基础,1,变形临时生命,属性与速度
+race:维多肯,种族,维多肯,,基础,0,,属性与速度
+race:卓尔混血儿,种族,卓尔混血儿,,部分,0,,魔法睡眠免疫、察觉熟练
+race:海精灵混血儿,种族,海精灵混血儿,,部分,0,,魔法睡眠免疫、察觉熟练
+race:木精灵混血儿,种族,木精灵混血儿,,部分,0,,魔法睡眠免疫、察觉熟练
+race:高等精灵混血儿,种族,高等精灵混血儿,,部分,0,,魔法睡眠免疫、察觉熟练
+race:西密克混合体,种族,西密克混合体,,基础,0,,属性与速度
+race:人鱼人,种族,人鱼人,,基础,1,伤害抗性 cold 奇数向下取整,属性与速度
+race:洛卡鱼人,种族,洛卡鱼人,,基础,0,,属性与速度
+race:蛙人,种族,蛙人,,基础,1,毒伤与中毒免疫,属性与速度
+race:维尔丹,种族,维尔丹,,基础,0,,属性与速度
+race:肯德人,种族,肯德人,,基础,0,,属性与速度
+race:达姆皮尔,种族,达姆皮尔,,基础,0,,属性与速度
+race:巫裔,种族,巫裔,,基础,0,,属性与速度
+race:复生者,种族,复生者,,部分,2,伤害抗性 poison 奇数向下取整 / 睡眠术免疫,毒素抗性
+race:自动侏儒,种族,自动侏儒,,部分,1,伤害抗性 poison 奇数向下取整,部分魔法心智豁免优势、毒素抗性
+race:河马人,种族,河马人,,基础,0,,属性与速度
+race:哈多兹（鼯猴人）,种族,哈多兹（鼯猴人）,,基础,0,,属性与速度
+race:浆怪人,种族,浆怪人,,基础,0,,属性与速度
+race:螳螂人,种族,螳螂人,,基础,0,,属性与速度
+race:宝石龙裔,种族,宝石龙裔,,部分,0,,火焰抗性
+race:金属龙裔,种族,金属龙裔,,部分,0,,火焰抗性
+race:彩色龙裔,种族,彩色龙裔,,部分,0,,火焰抗性
+race:野性提夫林,种族,野性提夫林,,部分,0,,火焰抗性
+race:翼型提夫林,种族,翼型提夫林,,部分,0,,火焰抗性
+race:龙纹人类（制造）,种族,龙纹人类（制造）,,基础,0,,属性与速度
+race:龙纹人类（通行）,种族,龙纹人类（通行）,,基础,0,,属性与速度
+race:龙纹人类（哨卫）,种族,龙纹人类（哨卫）,,基础,0,,属性与速度
+race:龙纹人类（驯兽）,种族,龙纹人类（驯兽）,,基础,0,,属性与速度
+race:龙纹矮人（守护）,种族,龙纹矮人（守护）,,部分,0,,毒素抗性
+race:龙纹精灵（暗影）,种族,龙纹精灵（暗影）,,部分,0,,魔法睡眠免疫、察觉熟练
+race:龙纹侏儒（书写）,种族,龙纹侏儒（书写）,,部分,0,,部分魔法心智豁免优势
+race:龙纹半身人（治疗）,种族,龙纹半身人（治疗）,,部分,0,,幸运重掷
+race:龙纹半身人（款待）,种族,龙纹半身人（款待）,,部分,0,,幸运重掷
+race:龙纹半兽人（寻觅）,种族,龙纹半兽人（寻觅）,,部分,0,,凶蛮攻击、不屈耐力
+race:龙纹半精灵（侦测）,种族,龙纹半精灵（侦测）,,部分,0,,魔法睡眠免疫
+race:龙纹半精灵（风暴）,种族,龙纹半精灵（风暴）,,部分,0,,魔法睡眠免疫
+race:血契提夫林,种族,血契提夫林,,部分,0,,火焰抗性
+race:寒渊提夫林,种族,寒渊提夫林,,部分,0,,火焰抗性
+race:自定义血统,种族,自定义血统,,部分,0,,起始专长
+race:自定义种族,种族,自定义种族,,基础,0,,属性与速度
+feat:警觉,专长,警觉,,部分,1,先攻 +5,请查看测试断言
+feat:健壮,专长,健壮,,部分,0,,请查看测试断言
+feat:机动,专长,机动,,部分,1,基础速度 +10,请查看测试断言
+feat:战地施法者,专长,战地施法者,,部分,0,,请查看测试断言
+feat:重甲大师,专长,重甲大师,,部分,1,非魔法武器伤害减少 3,请查看测试断言
+feat:凶蛮打手,专长,凶蛮打手,,部分,0,,请查看测试断言
+feat:巨武器大师,专长,巨武器大师,,部分,0,,请查看测试断言
+feat:神射手,专长,神射手,,部分,1,飞镖远程无劣势,请查看测试断言
+feat:幸运,专长,幸运,,部分,0,,请查看测试断言
+feat:强韧·力量,专长,强韧·力量,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:强韧·敏捷,专长,强韧·敏捷,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:强韧·体质,专长,强韧·体质,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:强韧·智力,专长,强韧·智力,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:强韧·感知,专长,强韧·感知,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:强韧·魅力,专长,强韧·魅力,,部分,1,对应属性和豁免熟练,请查看测试断言
+feat:敏锐心智,专长,敏锐心智,,部分,1,建卡属性增加 1,请查看测试断言
+feat:观察者·感知,专长,观察者·感知,,部分,1,建卡属性增加 1,请查看测试断言
+feat:观察者·智力,专长,观察者·智力,,部分,1,建卡属性增加 1,请查看测试断言
+feat:演员,专长,演员,,部分,1,建卡属性增加 1,请查看测试断言
+feat:运动健将·力量,专长,运动健将·力量,,部分,1,建卡属性增加 1,请查看测试断言
+feat:运动健将·敏捷,专长,运动健将·敏捷,,部分,1,建卡属性增加 1,请查看测试断言
+feat:弩专家,专长,弩专家,,部分,1,装填限制豁免,请查看测试断言
+feat:防御式决斗,专长,防御式决斗,,部分,1,灵巧武器可用反应加熟练值,请查看测试断言
+feat:酒馆斗殴者·力量,专长,酒馆斗殴者·力量,,部分,1,建卡属性增加 1,请查看测试断言
+feat:酒馆斗殴者·体质,专长,酒馆斗殴者·体质,,部分,1,建卡属性增加 1,请查看测试断言
+feat:耐久,专长,耐久,,部分,1,建卡属性增加 1,请查看测试断言
+feat:双武器战斗,专长,双武器战斗,,部分,1,双持非轻型近战武器 AC +1,非轻型双持与 AC
+feat:盾牌大师,专长,盾牌大师,,部分,1,盾击推倒,攻击后附赠推撞
+feat:长柄武器大师,专长,长柄武器大师,,部分,1,反端攻击伤害 d4,反端攻击
+feat:哨兵,专长,哨兵,,部分,0,,请查看测试断言
+feat:元素导师,专长,元素导师,,部分,1,火球每个1视作2且穿透火焰抗性,指定元素伤害的抗性穿透与部分伤害骰保底
+feat:法术狙击手,专长,法术狙击手,,部分,0,,请查看测试断言
+feat:魔法学徒,专长,魔法学徒,,部分,1,无施法位战士借用牧师感知，每长休一次,两戏法与每长休一次一环法术
+feat:仪式施法者,专长,仪式施法者,,部分,1,法师仪式书施放侦测魔法，计时且不耗位,仪式书起始两项与战外施法
+feat:灵巧,专长,灵巧,,部分,1,建卡属性增加 1,请查看测试断言
+feat:熟练,专长,熟练,,部分,1,三项不重复，技能与工具分开记录,三项技能或工具
+feat:医者,专长,医者,,部分,0,,医疗包救治
+feat:激励领袖,专长,激励领袖,,部分,0,,请查看测试断言
+feat:地城探索者,专长,地城探索者,,部分,0,,请查看测试断言
+feat:擒抱者,专长,擒抱者,,部分,1,攻击受擒目标有优势,攻击自己擒抱的目标有优势
+feat:语言学家,专长,语言学家,,部分,1,建卡属性增加 1,请查看测试断言
+feat:武器大师,专长,武器大师,,部分,2,指定敏捷提高和对应熟练 / 仅选中的武器获得熟练加值,属性与四件武器熟练
+feat:轻甲熟练,专长,轻甲熟练,,部分,2,指定敏捷提高和对应熟练 / 穿戴皮甲时的施法资格,属性和轻甲熟练
+feat:中甲熟练,专长,中甲熟练,,部分,1,指定敏捷提高和对应熟练,属性及中甲、盾牌熟练
+feat:重甲熟练,专长,重甲熟练,,部分,1,建卡属性增加 1,请查看测试断言
+feat:中甲大师,专长,中甲大师,,部分,0,,请查看测试断言
+feat:冲锋者,专长,冲锋者,,部分,0,,疾走后附赠攻击
+feat:骑乘战斗,专长,骑乘战斗,,部分,3,骑手与坐骑分开扣费、每回合只可上下马一次 / 对未骑乘且比坐骑小的目标近战优势 / 受训坐骑独立豁免，成功免伤、失败半伤,骑乘近战优势、部分范围伤害的坐骑敏捷豁免
+feat:潜伏者,专长,潜伏者,,部分,0,,请查看测试断言
+feat:法师杀手,专长,法师杀手,,部分,0,,打断专注豁免劣势
+trait:darkvision,种族特性,Darkvision,,待核对,0,,SRD 5.1 · darkvision
+trait:dwarven-resilience,种族特性,Dwarven Resilience,,部分,1,伤害抗性 poison 奇数向下取整,SRD 5.1 · dwarven-resilience
+trait:dwarven-combat-training,种族特性,Dwarven Combat Training,,待核对,0,,SRD 5.1 · dwarven-combat-training
+trait:tool-proficiency,种族特性,Tool Proficiency,,待核对,0,,SRD 5.1 · tool-proficiency
+trait:stonecunning,种族特性,Stonecunning,,待核对,0,,SRD 5.1 · stonecunning
+trait:dwarven-toughness,种族特性,Dwarven Toughness,,待核对,0,,SRD 5.1 · dwarven-toughness
+trait:keen-senses,种族特性,Keen Senses,,待核对,0,,SRD 5.1 · keen-senses
+trait:fey-ancestry,种族特性,Fey Ancestry,,部分,1,睡眠术免疫,SRD 5.1 · fey-ancestry
+trait:trance,种族特性,Trance,,待核对,0,,SRD 5.1 · trance
+trait:elf-weapon-training,种族特性,Elf Weapon Training,,待核对,0,,SRD 5.1 · elf-weapon-training
+trait:high-elf-cantrip,种族特性,High Elf Cantrip,,待核对,0,,SRD 5.1 · high-elf-cantrip
+trait:extra-language,种族特性,Extra Language,,待核对,0,,SRD 5.1 · extra-language
+trait:lucky,种族特性,Lucky,,部分,1,自然 1 重掷一次,SRD 5.1 · lucky
+trait:brave,种族特性,Brave,,待核对,0,,SRD 5.1 · brave
+trait:halfling-nimbleness,种族特性,Halfling Nimbleness,,待核对,0,,SRD 5.1 · halfling-nimbleness
+trait:naturally-stealthy,种族特性,Naturally Stealthy,,待核对,0,,SRD 5.1 · naturally-stealthy
+trait:draconic-ancestry,种族特性,Draconic Ancestry,,部分,1,十种祖先的元素与吐息形状,SRD 5.1 · draconic-ancestry
+trait:draconic-ancestry-black,种族特性,Draconic Ancestry (Black),,待核对,0,,SRD 5.1 · draconic-ancestry-black
+trait:draconic-ancestry-blue,种族特性,Draconic Ancestry (Blue),,待核对,0,,SRD 5.1 · draconic-ancestry-blue
+trait:draconic-ancestry-brass,种族特性,Draconic Ancestry (Brass),,待核对,0,,SRD 5.1 · draconic-ancestry-brass
+trait:draconic-ancestry-bronze,种族特性,Draconic Ancestry (Bronze),,待核对,0,,SRD 5.1 · draconic-ancestry-bronze
+trait:draconic-ancestry-copper,种族特性,Draconic Ancestry (Copper),,待核对,0,,SRD 5.1 · draconic-ancestry-copper
+trait:draconic-ancestry-gold,种族特性,Draconic Ancestry (Gold),,待核对,0,,SRD 5.1 · draconic-ancestry-gold
+trait:draconic-ancestry-green,种族特性,Draconic Ancestry (Green),,待核对,0,,SRD 5.1 · draconic-ancestry-green
+trait:draconic-ancestry-red,种族特性,Draconic Ancestry (Red),,待核对,0,,SRD 5.1 · draconic-ancestry-red
+trait:draconic-ancestry-silver,种族特性,Draconic Ancestry (Silver),,待核对,0,,SRD 5.1 · draconic-ancestry-silver
+trait:draconic-ancestry-white,种族特性,Draconic Ancestry (White),,待核对,0,,SRD 5.1 · draconic-ancestry-white
+trait:breath-weapon,种族特性,Breath Weapon,,待核对,0,,SRD 5.1 · breath-weapon
+trait:damage-resistance,种族特性,Damage Resistance,,待核对,0,,SRD 5.1 · damage-resistance
+trait:gnome-cunning,种族特性,Gnome Cunning,,待核对,0,,SRD 5.1 · gnome-cunning
+trait:artificers-lore,种族特性,Artificer's Lore,,部分,1,工艺历史双倍熟练,SRD 5.1 · artificers-lore
+trait:tinker,种族特性,Tinker,,待核对,0,,SRD 5.1 · tinker
+trait:skill-versatility,种族特性,Skill Versatility,,待核对,0,,SRD 5.1 · skill-versatility
+trait:menacing,种族特性,Menacing,,待核对,0,,SRD 5.1 · menacing
+trait:relentless-endurance,种族特性,Relentless Endurance,,部分,1,黑暗视觉距离 60 尺,SRD 5.1 · relentless-endurance
+trait:savage-attacks,种族特性,Savage Attacks,,待核对,0,,SRD 5.1 · savage-attacks
+trait:hellish-resistance,种族特性,Hellish Resistance,,部分,1,伤害抗性 fire 奇数向下取整,SRD 5.1 · hellish-resistance
+trait:infernal-legacy,种族特性,Infernal Legacy,,待核对,0,,SRD 5.1 · infernal-legacy
+feature:rage,职业特性,Rage,野蛮人,待核对,0,,Rage · 1 级
+feature:barbarian-unarmored-defense,职业特性,Unarmored Defense,野蛮人,待核对,0,,Unarmored Defense · 1 级
+feature:reckless-attack,职业特性,Reckless Attack,野蛮人,待核对,0,,Reckless Attack · 2 级
+feature:danger-sense,职业特性,Danger Sense,野蛮人,待核对,0,,Danger Sense · 2 级
+feature:primal-path,职业特性,Primal Path,野蛮人,待核对,0,,Primal Path · 3 级
+feature:frenzy,职业特性,Frenzy,野蛮人,待核对,0,,Frenzy · 3 级
+feature:barbarian-ability-score-improvement-1,职业特性,Ability Score Improvement,野蛮人,部分,0,,Ability Score Improvement · 4 级
+feature:barbarian-extra-attack,职业特性,Extra Attack,野蛮人,待核对,0,,Extra Attack · 5 级
+feature:fast-movement,职业特性,Fast Movement,野蛮人,待核对,0,,Fast Movement · 5 级
+feature:mindless-rage,职业特性,Mindless Rage,野蛮人,部分,0,,Mindless Rage · 6 级
+feature:primal-path-improvement-1,职业特性,Path feature,野蛮人,待核对,0,,Path feature · 6 级
+feature:feral-instinct,职业特性,Feral Instinct,野蛮人,待核对,0,,Feral Instinct · 7 级
+feature:barbarian-ability-score-improvement-2,职业特性,Ability Score Improvement,野蛮人,部分,0,,Ability Score Improvement · 8 级
+feature:brutal-critical-1-die,职业特性,Brutal Critical (1 die),野蛮人,待核对,0,,Brutal Critical (1 die) · 9 级
+feature:intimidating-presence,职业特性,Intimidating Presence,野蛮人,部分,0,,Intimidating Presence · 10 级
+feature:primal-path-improvement-2,职业特性,Path feature,野蛮人,待核对,0,,Path feature · 10 级
+feature:relentless-rage,职业特性,Relentless Rage,野蛮人,待核对,0,,Relentless Rage · 11 级
+feature:barbarian-ability-score-improvement-3,职业特性,Ability Score Improvement,野蛮人,部分,0,,Ability Score Improvement · 12 级
+feature:brutal-critical-2-dice,职业特性,Brutal Critical (2 dice),野蛮人,待核对,0,,Brutal Critical (2 dice) · 13 级
+feature:retaliation,职业特性,Retaliation,野蛮人,部分,0,,Retaliation · 14 级
+feature:primal-path-improvement-3,职业特性,Path feature,野蛮人,待核对,0,,Path feature · 14 级
+feature:persistent-rage,职业特性,Persistent Rage,野蛮人,待核对,0,,Persistent Rage · 15 级
+feature:barbarian-ability-score-improvement-4,职业特性,Ability Score Improvement,野蛮人,部分,0,,Ability Score Improvement · 16 级
+feature:brutal-critical-3-dice,职业特性,Brutal Critical (3 dice),野蛮人,待核对,0,,Brutal Critical (3 dice) · 17 级
+feature:indomitable-might,职业特性,Indomitable Might,野蛮人,部分,0,,Indomitable Might · 18 级
+feature:barbarian-ability-score-improvement-5,职业特性,Ability Score Improvement,野蛮人,部分,0,,Ability Score Improvement · 19 级
+feature:primal-champion,职业特性,Primal Champion,野蛮人,待核对,0,,Primal Champion · 20 级
+feature:spellcasting-bard,职业特性,Spellcasting: Bard,吟游诗人,待核对,0,,Spellcasting: Bard · 1 级
+feature:bardic-inspiration-d6,职业特性,Bardic Inspiration (d6),吟游诗人,待核对,0,,Bardic Inspiration (d6) · 1 级
+feature:jack-of-all-trades,职业特性,Jack of All Trades,吟游诗人,待核对,0,,Jack of All Trades · 2 级
+feature:song-of-rest-d6,职业特性,Song of Rest (d6),吟游诗人,待核对,0,,Song of Rest (d6) · 2 级
+feature:bard-college,职业特性,Bard College,吟游诗人,待核对,0,,Bard College · 3 级
+feature:bonus-proficiencies,职业特性,Bonus Proficiencies,吟游诗人,待核对,0,,Bonus Proficiencies · 3 级
+feature:cutting-words,职业特性,Cutting Words,吟游诗人,部分,0,,Cutting Words · 3 级
+feature:bard-expertise-1,职业特性,Expertise,吟游诗人,待核对,0,,Expertise · 3 级
+feature:bard-ability-score-improvement-1,职业特性,Ability Score Improvement,吟游诗人,部分,0,,Ability Score Improvement · 4 级
+feature:bardic-inspiration-d8,职业特性,Bardic Inspiration (d8),吟游诗人,待核对,0,,Bardic Inspiration (d8) · 5 级
+feature:font-of-inspiration,职业特性,Font of Inspiration,吟游诗人,待核对,0,,Font of Inspiration · 5 级
+feature:countercharm,职业特性,Countercharm,吟游诗人,待核对,0,,Countercharm · 6 级
+feature:bard-college-improvement-1,职业特性,Bard College feature,吟游诗人,待核对,0,,Bard College feature · 6 级
+feature:additional-magical-secrets,职业特性,Additional Magical Secrets,吟游诗人,待核对,0,,Additional Magical Secrets · 6 级
+feature:bard-ability-score-improvement-2,职业特性,Ability Score Improvement,吟游诗人,部分,0,,Ability Score Improvement · 8 级
+feature:song-of-rest-d8,职业特性,Song of Rest (d8),吟游诗人,待核对,0,,Song of Rest (d8) · 9 级
+feature:bardic-inspiration-d10,职业特性,Bardic Inspiration (d10),吟游诗人,待核对,0,,Bardic Inspiration (d10) · 10 级
+feature:bard-expertise-2,职业特性,Expertise,吟游诗人,待核对,0,,Expertise · 10 级
+feature:magical-secrets-1,职业特性,Magical Secrets,吟游诗人,待核对,0,,Magical Secrets · 10 级
+feature:bard-ability-score-improvement-3,职业特性,Ability Score Improvement,吟游诗人,部分,0,,Ability Score Improvement · 12 级
+feature:song-of-rest-d10,职业特性,Song of Rest (d10),吟游诗人,待核对,0,,Song of Rest (d10) · 13 级
+feature:magical-secrets-2,职业特性,Magical Secrets,吟游诗人,待核对,0,,Magical Secrets · 14 级
+feature:bard-college-improvement-2,职业特性,Bard College feature,吟游诗人,待核对,0,,Bard College feature · 14 级
+feature:peerless-skill,职业特性,Peerless Skill,吟游诗人,部分,0,,Peerless Skill · 14 级
+feature:bardic-inspiration-d12,职业特性,Bardic Inspiration (d12),吟游诗人,待核对,0,,Bardic Inspiration (d12) · 15 级
+feature:bard-ability-score-improvement-4,职业特性,Ability Score Improvement,吟游诗人,部分,0,,Ability Score Improvement · 16 级
+feature:song-of-rest-d12,职业特性,Song of Rest (d12),吟游诗人,待核对,0,,Song of Rest (d12) · 17 级
+feature:magical-secrets-3,职业特性,Magical Secrets,吟游诗人,待核对,0,,Magical Secrets · 18 级
+feature:bard-ability-score-improvement-5,职业特性,Ability Score Improvement,吟游诗人,部分,0,,Ability Score Improvement · 19 级
+feature:superior-inspiration,职业特性,Superior Inspiration,吟游诗人,待核对,0,,Superior Inspiration · 20 级
+feature:spellcasting-cleric,职业特性,施法,牧师,待核对,0,,Spellcasting: Cleric · 1 级
+feature:divine-domain,职业特性,神圣领域,牧师,待核对,0,,Divine Domain · 1 级
+feature:domain-spells-1,职业特性,领域法术 · 1级,牧师,待核对,0,,Domain Spells · 1 级
+feature:bonus-proficiency,职业特性,额外熟练,牧师,待核对,0,,Bonus Proficiency · 1 级
+feature:disciple-of-life,职业特性,生命门徒,牧师,部分,0,,Disciple of Life · 1 级
+feature:channel-divinity-1-rest,职业特性,引导神力,牧师,待核对,0,,Channel Divinity (1/rest) · 2 级
+feature:channel-divinity-turn-undead,职业特性,引导神力·驱散亡灵,牧师,待核对,0,,Channel Divinity: Turn Undead · 2 级
+feature:divine-domain-improvement-1,职业特性,神圣领域强化 · 2级,牧师,待核对,0,,Divine Domain feature · 2 级
+feature:channel-divinity-preserve-life,职业特性,引导神力·维持生命,牧师,待核对,0,,Channel Divinity: Preserve Life · 2 级
+feature:domain-spells-2,职业特性,领域法术 · 3级,牧师,待核对,0,,Domain Spells · 3 级
+feature:cleric-ability-score-improvement-1,职业特性,属性值提升 · 4级,牧师,部分,0,,Ability Score Improvement · 4 级
+feature:domain-spells-3,职业特性,领域法术 · 5级,牧师,待核对,0,,Domain Spells · 5 级
+feature:destroy-undead-cr-1-2-or-below,职业特性,摧毁亡灵,牧师,待核对,0,,Destroy Undead (CR 1/2 or below) · 5 级
+feature:channel-divinity-2-rest,职业特性,引导神力,牧师,待核对,0,,Channel Divinity (2/rest) · 6 级
+feature:divine-domain-improvement-2,职业特性,神圣领域强化 · 6级,牧师,待核对,0,,Divine Domain feature · 6 级
+feature:blessed-healer,职业特性,神佑医者,牧师,部分,0,,Blessed Healer · 6 级
+feature:domain-spells-4,职业特性,领域法术 · 7级,牧师,待核对,0,,Domain Spells · 7 级
+feature:cleric-ability-score-improvement-2,职业特性,属性值提升 · 8级,牧师,部分,0,,Ability Score Improvement · 8 级
+feature:destroy-undead-cr-1-or-below,职业特性,神圣领域强化,牧师,待核对,0,,Destroy Undead (CR 1 or below) · 8 级
+feature:divine-domain-improvement-3,职业特性,神圣打击 · 8级,牧师,待核对,0,,Divine Domain feature · 8 级
+feature:divine-strike,职业特性,摧毁亡灵,牧师,部分,0,,Divine Strike · 8 级
+feature:domain-spells-5,职业特性,领域法术 · 9级,牧师,待核对,0,,Domain Spells · 9 级
+feature:divine-intervention,职业特性,神圣干预,牧师,待核对,0,,Divine Intervention · 10 级
+feature:destroy-undead-cr-2-or-below,职业特性,摧毁亡灵,牧师,待核对,0,,Destroy Undead (CR 2 or below) · 11 级
+feature:cleric-ability-score-improvement-3,职业特性,属性值提升 · 12级,牧师,部分,0,,Ability Score Improvement · 12 级
+feature:destroy-undead-cr-3-or-below,职业特性,摧毁亡灵,牧师,待核对,0,,Destroy Undead (CR 3 or below) · 14 级
+feature:cleric-ability-score-improvement-4,职业特性,属性值提升 · 16级,牧师,部分,0,,Ability Score Improvement · 16 级
+feature:destroy-undead-cr-4-or-below,职业特性,神圣领域强化,牧师,待核对,0,,Destroy Undead (CR 4 or below) · 17 级
+feature:divine-domain-improvement-4,职业特性,至高治疗 · 17级,牧师,待核对,0,,Divine Domain feature · 17 级
+feature:supreme-healing,职业特性,摧毁亡灵,牧师,部分,0,,Supreme Healing · 17 级
+feature:channel-divinity-3-rest,职业特性,引导神力,牧师,待核对,0,,Channel Divinity (3/rest) · 18 级
+feature:cleric-ability-score-improvement-5,职业特性,属性值提升 · 19级,牧师,部分,0,,Ability Score Improvement · 19 级
+feature:divine-intervention-improvement,职业特性,神圣干预强化 · 20级,牧师,待核对,0,,Divine Intervention Improvement · 20 级
+feature:spellcasting-druid,职业特性,Spellcasting: Druid,德鲁伊,待核对,0,,Spellcasting: Druid · 1 级
+feature:druidic,职业特性,Druidic,德鲁伊,待核对,0,,Druidic · 1 级
+feature:wild-shape-cr-1-4-or-below-no-flying-or-swim-speed,职业特性,"Wild Shape (CR 1/4 or below, no flying or swim speed)",德鲁伊,待核对,0,,"Wild Shape (CR 1/4 or below, no flying or swim speed) · 2 级"
+feature:druid-circle,职业特性,Druid Circle,德鲁伊,待核对,0,,Druid Circle · 2 级
+feature:circle-of-the-land,职业特性,Circle of the Land,德鲁伊,待核对,0,,Circle of the Land · 2 级
+feature:circle-of-the-land-arctic,职业特性,Circle of the Land: Arctic,德鲁伊,待核对,0,,Circle of the Land: Arctic · 2 级
+feature:circle-of-the-land-coast,职业特性,Circle of the Land: Coast,德鲁伊,待核对,0,,Circle of the Land: Coast · 2 级
+feature:circle-of-the-land-desert,职业特性,Circle of the Land: Desert,德鲁伊,待核对,0,,Circle of the Land: Desert · 2 级
+feature:circle-of-the-land-forest,职业特性,Circle of the Land: Forest,德鲁伊,待核对,0,,Circle of the Land: Forest · 2 级
+feature:circle-of-the-land-grassland,职业特性,Circle of the Land: Grassland,德鲁伊,待核对,0,,Circle of the Land: Grassland · 2 级
+feature:circle-of-the-land-mountain,职业特性,Circle of the Land: Mountain,德鲁伊,待核对,0,,Circle of the Land: Mountain · 2 级
+feature:circle-of-the-land-swamp,职业特性,Circle of the Land: Swamp,德鲁伊,待核对,0,,Circle of the Land: Swamp · 2 级
+feature:bonus-cantrip,职业特性,Bonus Cantrip,德鲁伊,待核对,0,,Bonus Cantrip · 2 级
+feature:natural-recovery,职业特性,Natural Recovery,德鲁伊,待核对,0,,Natural Recovery · 2 级
+feature:circle-spells-1,职业特性,Circle Spells,德鲁伊,待核对,0,,Circle Spells · 3 级
+feature:wild-shape-cr-1-2-or-below-no-flying-speed,职业特性,"Wild Shape (CR 1/2 or below, no flying speed)",德鲁伊,待核对,0,,"Wild Shape (CR 1/2 or below, no flying speed) · 4 级"
+feature:druid-ability-score-improvement-1,职业特性,Ability Score Improvement,德鲁伊,部分,0,,Ability Score Improvement · 4 级
+feature:circle-spells-2,职业特性,Circle Spells,德鲁伊,待核对,0,,Circle Spells · 5 级
+feature:druid-circle-improvement-1,职业特性,Druid Circle feature,德鲁伊,待核对,0,,Druid Circle feature · 6 级
+feature:druid-lands-stride,职业特性,Land's Stride,德鲁伊,待核对,0,,Land's Stride · 6 级
+feature:circle-spells-3,职业特性,Circle Spells,德鲁伊,待核对,0,,Circle Spells · 7 级
+feature:wild-shape-cr-1-or-below,职业特性,Wild Shape (CR 1 or below),德鲁伊,待核对,0,,Wild Shape (CR 1 or below) · 8 级
+feature:druid-ability-score-improvement-2,职业特性,Ability Score Improvement,德鲁伊,部分,0,,Ability Score Improvement · 8 级
+feature:circle-spells-4,职业特性,Circle Spells,德鲁伊,待核对,0,,Circle Spells · 9 级
+feature:druid-circle-improvement-2,职业特性,Druid Circle feature,德鲁伊,待核对,0,,Druid Circle feature · 10 级
+feature:natures-ward,职业特性,Nature's Ward,德鲁伊,待核对,0,,Nature's Ward · 10 级
+feature:druid-ability-score-improvement-3,职业特性,Ability Score Improvement,德鲁伊,部分,0,,Ability Score Improvement · 12 级
+feature:druid-circle-improvement-3,职业特性,Druid Circle feature,德鲁伊,待核对,0,,Druid Circle feature · 14 级
+feature:natures-sanctuary,职业特性,Nature's Sanctuary,德鲁伊,待核对,0,,Nature's Sanctuary · 14 级
+feature:druid-ability-score-improvement-4,职业特性,Ability Score Improvement,德鲁伊,部分,0,,Ability Score Improvement · 16 级
+feature:druid-timeless-body,职业特性,Timeless Body,德鲁伊,待核对,0,,Timeless Body · 18 级
+feature:beast-spells,职业特性,Beast Spells,德鲁伊,待核对,0,,Beast Spells · 18 级
+feature:druid-ability-score-improvement-5,职业特性,Ability Score Improvement,德鲁伊,部分,0,,Ability Score Improvement · 19 级
+feature:archdruid,职业特性,Archdruid,德鲁伊,待核对,0,,Archdruid · 20 级
+feature:fighter-fighting-style,职业特性,战斗风格,战士,待核对,0,,Fighting Style · 1 级
+feature:fighter-fighting-style-archery,职业特性,箭术,战士,部分,0,,Fighting Style: Archery · 1 级
+feature:fighter-fighting-style-defense,职业特性,防御,战士,部分,0,,Fighting Style: Defense · 1 级
+feature:fighter-fighting-style-dueling,职业特性,对决,战士,待核对,0,,Fighting Style: Dueling · 1 级
+feature:fighter-fighting-style-great-weapon-fighting,职业特性,巨武器战斗,战士,待核对,0,,Fighting Style: Great Weapon Fighting · 1 级
+feature:fighter-fighting-style-protection,职业特性,保护,战士,待核对,0,,Fighting Style: Protection · 1 级
+feature:fighter-fighting-style-two-weapon-fighting,职业特性,双武器战斗,战士,待核对,0,,Fighting Style: Two-Weapon Fighting · 1 级
+feature:second-wind,职业特性,回气,战士,待核对,0,,Second Wind · 1 级
+feature:action-surge-1-use,职业特性,动作如潮,战士,待核对,0,,Action Surge (1 use) · 2 级
+feature:martial-archetype,职业特性,武术范型,战士,待核对,0,,Martial Archetype · 3 级
+feature:improved-critical,职业特性,精通重击,战士,部分,0,,Improved Critical · 3 级
+feature:fighter-ability-score-improvement-1,职业特性,属性值提升 · 4级,战士,部分,0,,Ability Score Improvement · 4 级
+feature:extra-attack-1,职业特性,额外攻击 · 5级,战士,部分,0,,Extra Attack · 5 级
+feature:fighter-ability-score-improvement-2,职业特性,属性值提升 · 6级,战士,部分,0,,Ability Score Improvement · 6 级
+feature:remarkable-athlete,职业特性,卓越运动员,战士,部分,0,,Remarkable Athlete · 7 级
+feature:martial-archetype-improvement-1,职业特性,武术范型强化 · 7级,战士,待核对,0,,Martial Archetype feature · 7 级
+feature:fighter-ability-score-improvement-3,职业特性,属性值提升 · 8级,战士,部分,0,,Ability Score Improvement · 8 级
+feature:indomitable-1-use,职业特性,不屈,战士,部分,0,,Indomitable (1 use) · 9 级
+feature:additional-fighting-style,职业特性,额外战斗风格,战士,待核对,0,,Additional Fighting Style · 10 级
+feature:martial-archetype-improvement-2,职业特性,武术范型强化 · 10级,战士,待核对,0,,Martial Archetype feature · 10 级
+feature:extra-attack-2,职业特性,额外攻击 · 11级,战士,部分,0,,Extra Attack (2) · 11 级
+feature:fighter-ability-score-improvement-4,职业特性,属性值提升 · 12级,战士,部分,0,,Ability Score Improvement · 12 级
+feature:indomitable-2-uses,职业特性,不屈,战士,部分,0,,Indomitable (2 uses) · 13 级
+feature:fighter-ability-score-improvement-5,职业特性,属性值提升 · 14级,战士,部分,0,,Ability Score Improvement · 14 级
+feature:superior-critical,职业特性,强力重击,战士,部分,0,,Superior Critical · 15 级
+feature:martial-archetype-improvement-3,职业特性,武术范型强化 · 15级,战士,待核对,0,,Martial Archetype feature · 15 级
+feature:fighter-ability-score-improvement-6,职业特性,属性值提升 · 16级,战士,部分,0,,Ability Score Improvement · 16 级
+feature:action-surge-2-uses,职业特性,动作如潮,战士,待核对,0,,Action Surge (2 uses) · 17 级
+feature:indomitable-3-uses,职业特性,不屈,战士,部分,0,,Indomitable (3 uses) · 17 级
+feature:martial-archetype-improvement-4,职业特性,生还者 · 18级,战士,待核对,0,,Martial Archetype feature · 18 级
+feature:survivor,职业特性,武术范型强化,战士,部分,0,,Survivor · 18 级
+feature:fighter-ability-score-improvement-7,职业特性,属性值提升 · 19级,战士,部分,0,,Ability Score Improvement · 19 级
+feature:extra-attack-3,职业特性,额外攻击 · 20级,战士,部分,0,,Extra Attack (3) · 20 级
+feature:monk-unarmored-defense,职业特性,Unarmored Defense,武僧,待核对,0,,Unarmored Defense · 1 级
+feature:martial-arts,职业特性,Martial Arts,武僧,待核对,0,,Martial Arts · 1 级
+feature:ki,职业特性,Ki,武僧,待核对,0,,Ki · 2 级
+feature:flurry-of-blows,职业特性,Flurry of Blows,武僧,待核对,0,,Flurry of Blows · 2 级
+feature:patient-defense,职业特性,Patient Defense,武僧,待核对,0,,Patient Defense · 2 级
+feature:step-of-the-wind,职业特性,Step of the Wind,武僧,待核对,0,,Step of the Wind · 2 级
+feature:unarmored-movement-1,职业特性,Unarmored Movement,武僧,待核对,0,,Unarmored Movement · 2 级
+feature:monastic-tradition,职业特性,Monastic Tradition,武僧,待核对,0,,Monastic Tradition · 3 级
+feature:deflect-missiles,职业特性,Deflect Missiles,武僧,待核对,0,,Deflect Missiles · 3 级
+feature:open-hand-technique,职业特性,Open Hand Technique,武僧,待核对,0,,Open Hand Technique · 3 级
+feature:monk-ability-score-improvement-1,职业特性,Ability Score Improvement,武僧,部分,0,,Ability Score Improvement · 4 级
+feature:slow-fall,职业特性,Slow Fall,武僧,待核对,0,,Slow Fall · 4 级
+feature:monk-extra-attack,职业特性,Extra Attack,武僧,待核对,0,,Extra Attack · 5 级
+feature:stunning-strike,职业特性,Stunning Strike,武僧,待核对,0,,Stunning Strike · 5 级
+feature:ki-empowered-strikes,职业特性,Ki Empowered Strikes,武僧,待核对,0,,Ki Empowered Strikes · 6 级
+feature:monastic-tradition-improvement-1,职业特性,Monastic Tradition feature,武僧,待核对,0,,Monastic Tradition feature · 6 级
+feature:wholeness-of-body,职业特性,Wholeness of Body,武僧,待核对,0,,Wholeness of Body · 6 级
+feature:monk-evasion,职业特性,Evasion,武僧,待核对,0,,Evasion · 7 级
+feature:stillness-of-mind,职业特性,Stillness of Mind,武僧,待核对,0,,Stillness of Mind · 7 级
+feature:monk-ability-score-improvement-2,职业特性,Ability Score Improvement,武僧,部分,0,,Ability Score Improvement · 8 级
+feature:unarmored-movement-2,职业特性,Unarmored Movement,武僧,待核对,0,,Unarmored Movement · 9 级
+feature:purity-of-body,职业特性,Purity of Body,武僧,待核对,0,,Purity of Body · 10 级
+feature:monastic-tradition-improvement-2,职业特性,Monastic Tradition feature,武僧,待核对,0,,Monastic Tradition feature · 11 级
+feature:tranquility,职业特性,Tranquility,武僧,待核对,0,,Tranquility · 11 级
+feature:monk-ability-score-improvement-3,职业特性,Ability Score Improvement,武僧,部分,0,,Ability Score Improvement · 12 级
+feature:tongue-of-the-sun-and-moon,职业特性,Tongue of the Sun and Moon,武僧,待核对,0,,Tongue of the Sun and Moon · 13 级
+feature:diamond-soul,职业特性,Diamond Soul,武僧,待核对,0,,Diamond Soul · 14 级
+feature:monk-timeless-body,职业特性,Timeless Body,武僧,待核对,0,,Timeless Body · 15 级
+feature:monk-ability-score-improvement-4,职业特性,Ability Score Improvement,武僧,部分,0,,Ability Score Improvement · 16 级
+feature:monastic-tradition-improvement-3,职业特性,Monastic Tradition feature,武僧,待核对,0,,Monastic Tradition feature · 17 级
+feature:quivering-palm,职业特性,Quivering Palm,武僧,待核对,0,,Quivering Palm · 17 级
+feature:empty-body,职业特性,Empty Body,武僧,待核对,0,,Empty Body · 18 级
+feature:monk-ability-score-improvement-5,职业特性,Ability Score Improvement,武僧,部分,0,,Ability Score Improvement · 19 级
+feature:perfect-self,职业特性,Perfect Self,武僧,待核对,0,,Perfect Self · 20 级
+feature:divine-sense,职业特性,Divine Sense,圣武士,待核对,0,,Divine Sense · 1 级
+feature:lay-on-hands,职业特性,Lay on Hands,圣武士,待核对,0,,Lay on Hands · 1 级
+feature:paladin-fighting-style,职业特性,Fighting Style,圣武士,待核对,0,,Fighting Style · 2 级
+feature:fighting-style-defense,职业特性,Fighting Style: Defense,圣武士,待核对,0,,Fighting Style: Defense · 2 级
+feature:fighting-style-dueling,职业特性,Fighting Style: Dueling,圣武士,待核对,0,,Fighting Style: Dueling · 2 级
+feature:fighting-style-great-weapon-fighting,职业特性,Fighting Style: Great Weapon Fighting,圣武士,待核对,0,,Fighting Style: Great Weapon Fighting · 2 级
+feature:fighting-style-protection,职业特性,Fighting Style: Protection,圣武士,待核对,0,,Fighting Style: Protection · 2 级
+feature:spellcasting-paladin,职业特性,Spellcasting: Paladin,圣武士,待核对,0,,Spellcasting: Paladin · 2 级
+feature:divine-smite,职业特性,Divine Smite,圣武士,待核对,0,,Divine Smite · 2 级
+feature:divine-health,职业特性,Divine Health,圣武士,待核对,0,,Divine Health · 3 级
+feature:sacred-oath,职业特性,Sacred Oath,圣武士,待核对,0,,Sacred Oath · 3 级
+feature:oath-spells,职业特性,Oath Spells,圣武士,待核对,0,,Oath Spells · 3 级
+feature:channel-divinity,职业特性,Channel Divinity,圣武士,待核对,0,,Channel Divinity · 3 级
+feature:channel-divinity-sacred-weapon,职业特性,Channel Divinity: Sacred Weapon,圣武士,待核对,0,,Channel Divinity: Sacred Weapon · 3 级
+feature:channel-divinity-turn-the-unholy,职业特性,Channel Divinity: Turn the Unholy,圣武士,待核对,0,,Channel Divinity: Turn the Unholy · 3 级
+feature:paladin-ability-score-improvement-1,职业特性,Ability Score Improvement,圣武士,部分,0,,Ability Score Improvement · 4 级
+feature:paladin-extra-attack,职业特性,Extra Attack,圣武士,待核对,0,,Extra Attack · 5 级
+feature:aura-of-protection,职业特性,Aura of Protection,圣武士,待核对,0,,Aura of Protection · 6 级
+feature:sacred-oath-improvement-1,职业特性,Sacred Oath feature,圣武士,待核对,0,,Sacred Oath feature · 7 级
+feature:aura-of-devotion,职业特性,Aura of Devotion,圣武士,待核对,0,,Aura of Devotion · 7 级
+feature:paladin-ability-score-improvement-2,职业特性,Ability Score Improvement,圣武士,部分,0,,Ability Score Improvement · 8 级
+feature:aura-of-courage,职业特性,Aura of Courage,圣武士,待核对,0,,Aura of Courage · 10 级
+feature:improved-divine-smite,职业特性,Improved Divine Smite,圣武士,待核对,0,,Improved Divine Smite · 11 级
+feature:paladin-ability-score-improvement-3,职业特性,Ability Score Improvement,圣武士,部分,0,,Ability Score Improvement · 12 级
+feature:cleansing-touch,职业特性,Cleansing Touch,圣武士,待核对,0,,Cleansing Touch · 14 级
+feature:sacred-oath-improvement-2,职业特性,Sacred Oath feature,圣武士,待核对,0,,Sacred Oath feature · 15 级
+feature:purity-of-spirit,职业特性,Purity of Spirit,圣武士,待核对,0,,Purity of Spirit · 15 级
+feature:paladin-ability-score-improvement-4,职业特性,Ability Score Improvement,圣武士,部分,0,,Ability Score Improvement · 16 级
+feature:aura-improvements,职业特性,Aura improvements,圣武士,待核对,0,,Aura improvements · 18 级
+feature:paladin-ability-score-improvement-5,职业特性,Ability Score Improvement,圣武士,部分,0,,Ability Score Improvement · 19 级
+feature:sacred-oath-improvement-3,职业特性,Sacred Oath feature,圣武士,待核对,0,,Sacred Oath feature · 20 级
+feature:holy-nimbus,职业特性,Holy Nimbus,圣武士,待核对,0,,Holy Nimbus · 20 级
+feature:favored-enemy-1-type,职业特性,Favored Enemy (1 type),游侠,待核对,0,,Favored Enemy (1 type) · 1 级
+feature:natural-explorer-1-terrain-type,职业特性,Natural Explorer (1 terrain type),游侠,待核对,0,,Natural Explorer (1 terrain type) · 1 级
+feature:ranger-fighting-style,职业特性,Fighting Style,游侠,待核对,0,,Fighting Style · 2 级
+feature:ranger-fighting-style-archery,职业特性,Fighting Style: Archery,游侠,待核对,0,,Fighting Style: Archery · 2 级
+feature:ranger-fighting-style-defense,职业特性,Fighting Style: Defense,游侠,待核对,0,,Fighting Style: Defense · 2 级
+feature:ranger-fighting-style-dueling,职业特性,Fighting Style: Dueling,游侠,待核对,0,,Fighting Style: Dueling · 2 级
+feature:ranger-fighting-style-two-weapon-fighting,职业特性,Fighting Style: Two-Weapon Fighting,游侠,待核对,0,,Fighting Style: Two-Weapon Fighting · 2 级
+feature:spellcasting-ranger,职业特性,Spellcasting: Ranger,游侠,待核对,0,,Spellcasting: Ranger · 2 级
+feature:ranger-archetype,职业特性,Ranger Archetype,游侠,待核对,0,,Ranger Archetype · 3 级
+feature:hunters-prey,职业特性,Hunter's Prey,游侠,待核对,0,,Hunter's Prey · 3 级
+feature:hunters-prey-colossus-slayer,职业特性,Hunter's Prey: Colossus Slayer,游侠,待核对,0,,Hunter's Prey: Colossus Slayer · 3 级
+feature:hunters-prey-giant-killer,职业特性,Hunter's Prey: Giant Killer,游侠,待核对,0,,Hunter's Prey: Giant Killer · 3 级
+feature:hunters-prey-horde-breaker,职业特性,Hunter's Prey: Horde Breaker,游侠,待核对,0,,Hunter's Prey: Horde Breaker · 3 级
+feature:primeval-awareness,职业特性,Primeval Awareness,游侠,待核对,0,,Primeval Awareness · 3 级
+feature:ranger-ability-score-improvement-1,职业特性,Ability Score Improvement,游侠,部分,0,,Ability Score Improvement · 4 级
+feature:ranger-extra-attack,职业特性,Extra Attack,游侠,待核对,0,,Extra Attack · 5 级
+feature:favored-enemy-2-types,职业特性,Favored Enemy (2 types),游侠,待核对,0,,Favored Enemy (2 types) · 6 级
+feature:natural-explorer-2-terrain-types,职业特性,Natural Explorer (2 terrain types),游侠,待核对,0,,Natural Explorer (2 terrain types) · 6 级
+feature:ranger-archetype-improvement-1,职业特性,Ranger Archetype feature,游侠,待核对,0,,Ranger Archetype feature · 7 级
+feature:defensive-tactics,职业特性,Defensive Tactics,游侠,待核对,0,,Defensive Tactics · 7 级
+feature:defensive-tactics-escape-the-horde,职业特性,Defensive Tactics: Escape the Horde,游侠,待核对,0,,Defensive Tactics: Escape the Horde · 7 级
+feature:defensive-tactics-multiattack-defense,职业特性,Defensive Tactics: Multiattack Defense,游侠,待核对,0,,Defensive Tactics: Multiattack Defense · 7 级
+feature:defensive-tactics-steel-will,职业特性,Defensive Tactics: Steel Will,游侠,待核对,0,,Defensive Tactics: Steel Will · 7 级
+feature:ranger-ability-score-improvement-2,职业特性,Ability Score Improvement,游侠,部分,0,,Ability Score Improvement · 8 级
+feature:ranger-lands-stride,职业特性,Land's Stride,游侠,待核对,0,,Land's Stride · 8 级
+feature:natural-explorer-3-terrain-types,职业特性,Natural Explorer (3 terrain types),游侠,待核对,0,,Natural Explorer (3 terrain types) · 10 级
+feature:hide-in-plain-sight,职业特性,Hide in Plain Sight,游侠,待核对,0,,Hide in Plain Sight · 10 级
+feature:ranger-archetype-improvement-2,职业特性,Ranger Archetype feature,游侠,待核对,0,,Ranger Archetype feature · 11 级
+feature:multiattack,职业特性,Multiattack,游侠,待核对,0,,Multiattack · 11 级
+feature:multiattack-volley,职业特性,Multiattack: Volley,游侠,待核对,0,,Multiattack: Volley · 11 级
+feature:multiattack-whirlwind-attack,职业特性,Multiattack: Whirlwind Attack,游侠,待核对,0,,Multiattack: Whirlwind Attack · 11 级
+feature:ranger-ability-score-improvement-3,职业特性,Ability Score Improvement,游侠,部分,0,,Ability Score Improvement · 12 级
+feature:favored-enemy-3-enemies,职业特性,Favored Enemy (3 enemies),游侠,待核对,0,,Favored Enemy (3 enemies) · 14 级
+feature:vanish,职业特性,Vanish,游侠,待核对,0,,Vanish · 14 级
+feature:ranger-archetype-improvement-3,职业特性,Ranger Archetype feature,游侠,待核对,0,,Ranger Archetype feature · 15 级
+feature:superior-hunters-defense,职业特性,Superior Hunter's Defense,游侠,待核对,0,,Superior Hunter's Defense · 15 级
+feature:superior-hunters-defense-evasion,职业特性,Superior Hunter's Defense: Evasion,游侠,待核对,0,,Superior Hunter's Defense: Evasion · 15 级
+feature:superior-hunters-defense-stand-against-the-tide,职业特性,Superior Hunter's Defense: Stand Against the Tide,游侠,待核对,0,,Superior Hunter's Defense: Stand Against the Tide · 15 级
+feature:superior-hunters-defense-uncanny-dodge,职业特性,Superior Hunter's Defense: Uncanny Dodge,游侠,待核对,0,,Superior Hunter's Defense: Uncanny Dodge · 15 级
+feature:ranger-ability-score-improvement-4,职业特性,Ability Score Improvement,游侠,部分,0,,Ability Score Improvement · 16 级
+feature:feral-senses,职业特性,Feral Senses,游侠,待核对,0,,Feral Senses · 18 级
+feature:ranger-ability-score-improvement-5,职业特性,Ability Score Improvement,游侠,部分,0,,Ability Score Improvement · 19 级
+feature:foe-slayer,职业特性,Foe Slayer,游侠,待核对,0,,Foe Slayer · 20 级
+feature:rogue-expertise-1,职业特性,专精,游荡者,部分,0,,Expertise · 1 级
+feature:sneak-attack,职业特性,偷袭,游荡者,部分,0,,Sneak Attack · 1 级
+feature:thieves-cant,职业特性,盗贼黑话,游荡者,待核对,0,,Thieves' Cant · 1 级
+feature:cunning-action,职业特性,灵巧动作,游荡者,待核对,0,,Cunning Action · 2 级
+feature:roguish-archetype,职业特性,游荡者范型,游荡者,待核对,0,,Roguish Archetype · 3 级
+feature:fast-hands,职业特性,快手,游荡者,待核对,0,,Fast Hands · 3 级
+feature:second-story-work,职业特性,攀爬高手,游荡者,待核对,0,,Second-Story Work · 3 级
+feature:rogue-ability-score-improvement-1,职业特性,属性值提升 · 4级,游荡者,部分,0,,Ability Score Improvement · 4 级
+feature:uncanny-dodge,职业特性,直觉闪避,游荡者,部分,0,,Uncanny Dodge · 5 级
+feature:rogue-expertise-2,职业特性,专精,游荡者,部分,0,,Expertise · 6 级
+feature:rogue-evasion,职业特性,反射闪避,游荡者,部分,0,,Evasion · 7 级
+feature:rogue-ability-score-improvement-2,职业特性,属性值提升 · 8级,游荡者,部分,0,,Ability Score Improvement · 8 级
+feature:roguish-archetype-improvement-1,职业特性,游荡者范型强化 · 9级,游荡者,待核对,0,,Roguish Archetype feature · 9 级
+feature:supreme-sneak,职业特性,高等潜行,游荡者,待核对,0,,Supreme Sneak · 9 级
+feature:rogue-ability-score-improvement-3,职业特性,属性值提升 · 10级,游荡者,部分,0,,Ability Score Improvement · 10 级
+feature:reliable-talent,职业特性,可靠才能,游荡者,部分,0,,Reliable Talent · 11 级
+feature:rogue-ability-score-improvement-4,职业特性,属性值提升 · 12级,游荡者,部分,0,,Ability Score Improvement · 12 级
+feature:roguish-archetype-improvement-2,职业特性,游荡者范型强化 · 13级,游荡者,待核对,0,,Roguish Archetype feature · 13 级
+feature:use-magic-device,职业特性,使用魔法装置,游荡者,待核对,0,,Use Magic Device · 13 级
+feature:blindsense,职业特性,盲感,游荡者,待核对,0,,Blindsense · 14 级
+feature:slippery-mind,职业特性,油滑心智,游荡者,部分,0,,Slippery Mind · 15 级
+feature:rogue-ability-score-improvement-5,职业特性,属性值提升 · 16级,游荡者,部分,0,,Ability Score Improvement · 16 级
+feature:roguish-archetype-improvement-3,职业特性,盗贼反射 · 17级,游荡者,待核对,0,,Roguish Archetype feature · 17 级
+feature:thiefs-reflexes,职业特性,游荡者范型强化,游荡者,部分,0,,Thief's Reflexes · 17 级
+feature:elusive,职业特性,难以捉摸,游荡者,部分,0,,Elusive · 18 级
+feature:rogue-ability-score-improvement-6,职业特性,属性值提升 · 19级,游荡者,部分,0,,Ability Score Improvement · 19 级
+feature:stroke-of-luck,职业特性,幸运一击,游荡者,部分,0,,Stroke of Luck · 20 级
+feature:spellcasting-sorcerer,职业特性,Spellcasting: Sorcerer,术士,待核对,0,,Spellcasting: Sorcerer · 1 级
+feature:sorcerous-origin,职业特性,Sorcerous Origin,术士,待核对,0,,Sorcerous Origin · 1 级
+feature:dragon-ancestor,职业特性,Dragon Ancestor,术士,待核对,0,,Dragon Ancestor · 1 级
+feature:dragon-ancestor-black---acid-damage,职业特性,Dragon Ancestor: Black - Acid Damage,术士,待核对,0,,Dragon Ancestor: Black - Acid Damage · 1 级
+feature:dragon-ancestor-blue---lightning-damage,职业特性,Dragon Ancestor: Blue - Lightning Damage,术士,待核对,0,,Dragon Ancestor: Blue - Lightning Damage · 1 级
+feature:dragon-ancestor-brass---fire-damage,职业特性,Dragon Ancestor: Brass - Fire Damage,术士,待核对,0,,Dragon Ancestor: Brass - Fire Damage · 1 级
+feature:dragon-ancestor-bronze---lightning-damage,职业特性,Dragon Ancestor: Bronze - Lightning Damage,术士,待核对,0,,Dragon Ancestor: Bronze - Lightning Damage · 1 级
+feature:dragon-ancestor-copper---acid-damage,职业特性,Dragon Ancestor: Copper - Acid Damage,术士,待核对,0,,Dragon Ancestor: Copper - Acid Damage · 1 级
+feature:dragon-ancestor-gold---fire-damage,职业特性,Dragon Ancestor: Gold - Fire Damage,术士,待核对,0,,Dragon Ancestor: Gold - Fire Damage · 1 级
+feature:dragon-ancestor-green---poison-damage,职业特性,Dragon Ancestor: Green - Poison Damage,术士,待核对,0,,Dragon Ancestor: Green - Poison Damage · 1 级
+feature:dragon-ancestor-red---fire-damage,职业特性,Dragon Ancestor: Red - Fire Damage,术士,待核对,0,,Dragon Ancestor: Red - Fire Damage · 1 级
+feature:dragon-ancestor-silver---cold-damage,职业特性,Dragon Ancestor: Silver - Cold Damage,术士,待核对,0,,Dragon Ancestor: Silver - Cold Damage · 1 级
+feature:dragon-ancestor-white---cold-damage,职业特性,Dragon Ancestor: White - Cold Damage,术士,待核对,0,,Dragon Ancestor: White - Cold Damage · 1 级
+feature:draconic-resilience,职业特性,Draconic Resilience,术士,待核对,0,,Draconic Resilience · 1 级
+feature:font-of-magic,职业特性,Font of Magic,术士,待核对,0,,Font of Magic · 2 级
+feature:flexible-casting-creating-spell-slots,职业特性,Flexible Casting: Creating Spell Slots,术士,待核对,0,,Flexible Casting: Creating Spell Slots · 2 级
+feature:flexible-casting-converting-spell-slot,职业特性,Flexible Casting: Converting Spell Slot,术士,待核对,0,,Flexible Casting: Converting Spell Slot · 2 级
+feature:metamagic-1,职业特性,Metamagic,术士,待核对,0,,Metamagic · 3 级
+feature:metamagic-careful-spell,职业特性,Metamagic: Careful Spell,术士,待核对,0,,Metamagic: Careful Spell · 3 级
+feature:metamagic-distant-spell,职业特性,Metamagic: Distant Spell,术士,待核对,0,,Metamagic: Distant Spell · 3 级
+feature:metamagic-empowered-spell,职业特性,Metamagic: Empowered Spell,术士,待核对,0,,Metamagic: Empowered Spell · 3 级
+feature:metamagic-extended-spell,职业特性,Metamagic: Extended Spell,术士,待核对,0,,Metamagic: Extended Spell · 3 级
+feature:metamagic-heightened-spell,职业特性,Metamagic: Heightened Spell,术士,待核对,0,,Metamagic: Heightened Spell · 3 级
+feature:metamagic-quickened-spell,职业特性,Metamagic: Quickened Spell,术士,待核对,0,,Metamagic: Quickened Spell · 3 级
+feature:metamagic-subtle-spell,职业特性,Metamagic: Subtle Spell,术士,待核对,0,,Metamagic: Subtle Spell · 3 级
+feature:metamagic-twinned-spell,职业特性,Metamagic: Twinned Spell,术士,待核对,0,,Metamagic: Twinned Spell · 3 级
+feature:sorcerer-ability-score-improvement-1,职业特性,Ability Score Improvement,术士,部分,0,,Ability Score Improvement · 4 级
+feature:sorcerous-origin-improvement-1,职业特性,Sorcerous Origin feature,术士,待核对,0,,Sorcerous Origin feature · 6 级
+feature:elemental-affinity,职业特性,Elemental Affinity,术士,待核对,0,,Elemental Affinity · 6 级
+feature:sorcerer-ability-score-improvement-2,职业特性,Ability Score Improvement,术士,部分,0,,Ability Score Improvement · 8 级
+feature:metamagic-2,职业特性,Metamagic,术士,待核对,0,,Metamagic · 10 级
+feature:sorcerer-ability-score-improvement-3,职业特性,Ability Score Improvement,术士,部分,0,,Ability Score Improvement · 12 级
+feature:sorcerous-origin-improvement-2,职业特性,Sorcerous Origin feature,术士,待核对,0,,Sorcerous Origin feature · 14 级
+feature:dragon-wings,职业特性,Dragon Wings,术士,待核对,0,,Dragon Wings · 14 级
+feature:sorcerer-ability-score-improvement-4,职业特性,Ability Score Improvement,术士,部分,0,,Ability Score Improvement · 16 级
+feature:metamagic-3,职业特性,Metamagic,术士,待核对,0,,Metamagic · 17 级
+feature:sorcerous-origin-improvement-3,职业特性,Sorcerous Origin feature,术士,待核对,0,,Sorcerous Origin feature · 18 级
+feature:draconic-presence,职业特性,Draconic Presence,术士,待核对,0,,Draconic Presence · 18 级
+feature:sorcerer-ability-score-improvement-5,职业特性,Ability Score Improvement,术士,部分,0,,Ability Score Improvement · 19 级
+feature:sorcerous-restoration,职业特性,Sorcerous Restoration,术士,待核对,0,,Sorcerous Restoration · 20 级
+feature:otherworldly-patron,职业特性,Otherworldly Patron,邪术师,待核对,0,,Otherworldly Patron · 1 级
+feature:dark-ones-blessing,职业特性,Dark One's Blessing,邪术师,待核对,0,,Dark One's Blessing · 1 级
+feature:pact-magic,职业特性,Pact Magic,邪术师,待核对,0,,Pact Magic · 1 级
+feature:eldritch-invocations,职业特性,Eldritch Invocations,邪术师,待核对,0,,Eldritch Invocations · 2 级
+feature:eldritch-invocation-agonizing-blast,职业特性,Eldritch Invocation: Agonizing Blast,邪术师,待核对,0,,Eldritch Invocation: Agonizing Blast · 2 级
+feature:eldritch-invocation-armor-of-shadows,职业特性,Eldritch Invocation: Armor of Shadows,邪术师,待核对,0,,Eldritch Invocation: Armor of Shadows · 2 级
+feature:eldritch-invocation-beast-speech,职业特性,Eldritch Invocation: Beast Speech,邪术师,待核对,0,,Eldritch Invocation: Beast Speech · 2 级
+feature:eldritch-invocation-beguiling-influence,职业特性,Eldritch Invocation: Beguiling Influence,邪术师,待核对,0,,Eldritch Invocation: Beguiling Influence · 2 级
+feature:eldritch-invocation-book-of-ancient-secrets,职业特性,Eldritch Invocation: Book of Ancient Secrets,邪术师,待核对,0,,Eldritch Invocation: Book of Ancient Secrets · 2 级
+feature:eldritch-invocation-devils-sight,职业特性,Eldritch Invocation: Devil's Sight,邪术师,待核对,0,,Eldritch Invocation: Devil's Sight · 2 级
+feature:eldritch-invocation-eldritch-sight,职业特性,Eldritch Invocation: Eldritch Sight,邪术师,待核对,0,,Eldritch Invocation: Eldritch Sight · 2 级
+feature:eldritch-invocation-eldritch-spear,职业特性,Eldritch Invocation: Eldritch Spear,邪术师,待核对,0,,Eldritch Invocation: Eldritch Spear · 2 级
+feature:eldritch-invocation-eyes-of-the-rune-keeper,职业特性,Eldritch Invocation: Eyes of the Rune Keeper,邪术师,待核对,0,,Eldritch Invocation: Eyes of the Rune Keeper · 2 级
+feature:eldritch-invocation-fiendish-vigor,职业特性,Eldritch Invocation: Fiendish Vigor,邪术师,待核对,0,,Eldritch Invocation: Fiendish Vigor · 2 级
+feature:eldritch-invocation-gaze-of-two-minds,职业特性,Eldritch Invocation: Gaze of Two Minds,邪术师,待核对,0,,Eldritch Invocation: Gaze of Two Minds · 2 级
+feature:eldritch-invocation-mask-of-many-faces,职业特性,Eldritch Invocation: Mask of Many Faces,邪术师,待核对,0,,Eldritch Invocation: Mask of Many Faces · 2 级
+feature:eldritch-invocation-misty-visions,职业特性,Eldritch Invocation: Misty Visions,邪术师,待核对,0,,Eldritch Invocation: Misty Visions · 2 级
+feature:eldritch-invocation-repelling-blast,职业特性,Eldritch Invocation: Repelling Blast,邪术师,待核对,0,,Eldritch Invocation: Repelling Blast · 2 级
+feature:eldritch-invocation-thief-of-five-fates,职业特性,Eldritch Invocation: Thief of Five Fates,邪术师,待核对,0,,Eldritch Invocation: Thief of Five Fates · 2 级
+feature:eldritch-invocation-voice-of-the-chain-master,职业特性,Eldritch Invocation: Voice of the Chain Master,邪术师,待核对,0,,Eldritch Invocation: Voice of the Chain Master · 2 级
+feature:eldritch-invocation-mire-the-mind,职业特性,Eldritch Invocation: Mire the Mind,邪术师,待核对,0,,Eldritch Invocation: Mire the Mind · 5 级
+feature:eldritch-invocation-one-with-shadows,职业特性,Eldritch Invocation: One with Shadows,邪术师,待核对,0,,Eldritch Invocation: One with Shadows · 5 级
+feature:eldritch-invocation-sign-of-ill-omen,职业特性,Eldritch Invocation: Sign of Ill Omen,邪术师,待核对,0,,Eldritch Invocation: Sign of Ill Omen · 5 级
+feature:eldritch-invocation-thirsting-blade,职业特性,Eldritch Invocation: Thirsting Blade,邪术师,待核对,0,,Eldritch Invocation: Thirsting Blade · 5 级
+feature:otherworldly-patron-improvement-1,职业特性,Otherworldly Patron feature,邪术师,待核对,0,,Otherworldly Patron feature · 6 级
+feature:eldritch-invocation-bewitching-whispers,职业特性,Eldritch Invocation: Bewitching Whispers,邪术师,待核对,0,,Eldritch Invocation: Bewitching Whispers · 7 级
+feature:eldritch-invocation-dreadful-word,职业特性,Eldritch Invocation: Dreadful Word,邪术师,待核对,0,,Eldritch Invocation: Dreadful Word · 7 级
+feature:eldritch-invocation-sculptor-of-flesh,职业特性,Eldritch Invocation: Sculptor of Flesh,邪术师,待核对,0,,Eldritch Invocation: Sculptor of Flesh · 7 级
+feature:eldritch-invocation-ascendant-step,职业特性,Eldritch Invocation: Ascendant Step,邪术师,待核对,0,,Eldritch Invocation: Ascendant Step · 9 级
+feature:eldritch-invocation-minions-of-chaos,职业特性,Eldritch Invocation: Minions of Chaos,邪术师,待核对,0,,Eldritch Invocation: Minions of Chaos · 9 级
+feature:eldritch-invocation-otherworldly-leap,职业特性,Eldritch Invocation: Otherworldly Leap,邪术师,待核对,0,,Eldritch Invocation: Otherworldly Leap · 9 级
+feature:eldritch-invocation-whispers-of-the-grave,职业特性,Eldritch Invocation: Whispers of the Grave,邪术师,待核对,0,,Eldritch Invocation: Whispers of the Grave · 9 级
+feature:otherworldly-patron-improvement-2,职业特性,Otherworldly Patron feature,邪术师,待核对,0,,Otherworldly Patron feature · 10 级
+feature:eldritch-invocation-lifedrinker,职业特性,Eldritch Invocation: Lifedrinker,邪术师,待核对,0,,Eldritch Invocation: Lifedrinker · 12 级
+feature:otherworldly-patron-improvement-3,职业特性,Otherworldly Patron feature,邪术师,待核对,0,,Otherworldly Patron feature · 14 级
+feature:eldritch-invocation-chains-of-carceri,职业特性,Eldritch Invocation: Chains of Carceri,邪术师,待核对,0,,Eldritch Invocation: Chains of Carceri · 15 级
+feature:eldritch-invocation-master-of-myriad-forms,职业特性,Eldritch Invocation: Master of Myriad Forms,邪术师,待核对,0,,Eldritch Invocation: Master of Myriad Forms · 15 级
+feature:eldritch-invocation-visions-of-distant-realms,职业特性,Eldritch Invocation: Visions of Distant Realms,邪术师,待核对,0,,Eldritch Invocation: Visions of Distant Realms · 15 级
+feature:eldritch-invocation-witch-sight,职业特性,Eldritch Invocation: Witch Sight,邪术师,待核对,0,,Eldritch Invocation: Witch Sight · 15 级
+feature:pact-boon,职业特性,Pact Boon,邪术师,待核对,0,,Pact Boon · 3 级
+feature:pact-of-the-chain,职业特性,Pact of the Chain,邪术师,待核对,0,,Pact of the Chain · 3 级
+feature:pact-of-the-blade,职业特性,Pact of the Blade,邪术师,待核对,0,,Pact of the Blade · 3 级
+feature:pact-of-the-tome,职业特性,Pact of the Tome,邪术师,待核对,0,,Pact of the Tome · 3 级
+feature:warlock-ability-score-improvement-1,职业特性,Ability Score Improvement,邪术师,部分,0,,Ability Score Improvement · 4 级
+feature:dark-ones-own-luck,职业特性,Dark One's Own Luck,邪术师,待核对,0,,Dark One's Own Luck · 6 级
+feature:warlock-ability-score-improvement-2,职业特性,Ability Score Improvement,邪术师,部分,0,,Ability Score Improvement · 8 级
+feature:fiendish-resilience,职业特性,Fiendish Resilience,邪术师,待核对,0,,Fiendish Resilience · 10 级
+feature:mystic-arcanum-6th-level,职业特性,Mystic Arcanum (6th level),邪术师,待核对,0,,Mystic Arcanum (6th level) · 11 级
+feature:warlock-ability-score-improvement-3,职业特性,Ability Score Improvement,邪术师,部分,0,,Ability Score Improvement · 12 级
+feature:mystic-arcanum-7th-level,职业特性,Mystic Arcanum (7th level),邪术师,待核对,0,,Mystic Arcanum (7th level) · 13 级
+feature:hurl-through-hell,职业特性,Hurl Through Hell,邪术师,待核对,0,,Hurl Through Hell · 14 级
+feature:mystic-arcanum-8th-level,职业特性,Mystic Arcanum (8th level),邪术师,待核对,0,,Mystic Arcanum (8th level) · 15 级
+feature:warlock-ability-score-improvement-4,职业特性,Ability Score Improvement,邪术师,部分,0,,Ability Score Improvement · 16 级
+feature:mystic-arcanum-9th-level,职业特性,Mystic Arcanum (9th level),邪术师,待核对,0,,Mystic Arcanum (9th level) · 17 级
+feature:warlock-ability-score-improvement-5,职业特性,Ability Score Improvement,邪术师,部分,0,,Ability Score Improvement · 19 级
+feature:eldritch-master,职业特性,Eldritch Master,邪术师,待核对,0,,Eldritch Master · 20 级
+feature:spellcasting-wizard,职业特性,施法,法师,待核对,0,,Spellcasting: Wizard · 1 级
+feature:arcane-recovery,职业特性,奥术回想,法师,部分,0,,Arcane Recovery · 1 级
+feature:arcane-tradition,职业特性,奥术传统,法师,待核对,0,,Arcane Tradition · 2 级
+feature:evocation-savant,职业特性,塑能学者,法师,待核对,0,,Evocation Savant · 2 级
+feature:sculpt-spells,职业特性,法术塑形,法师,部分,0,,Sculpt Spells · 2 级
+feature:wizard-ability-score-improvement-1,职业特性,属性值提升 · 4级,法师,部分,0,,Ability Score Improvement · 4 级
+feature:arcane-tradition-improvement-1,职业特性,奥术传统强化 · 6级,法师,待核对,0,,Arcane Tradition feature · 6 级
+feature:potent-cantrip,职业特性,强力戏法,法师,部分,0,,Potent Cantrip · 6 级
+feature:wizard-ability-score-improvement-2,职业特性,属性值提升 · 8级,法师,部分,0,,Ability Score Improvement · 8 级
+feature:arcane-tradition-improvement-2,职业特性,奥术传统强化 · 10级,法师,待核对,0,,Arcane Tradition feature · 10 级
+feature:empowered-evocation,职业特性,强效塑能,法师,部分,0,,Empowered Evocation · 10 级
+feature:wizard-ability-score-improvement-3,职业特性,属性值提升 · 12级,法师,部分,0,,Ability Score Improvement · 12 级
+feature:arcane-tradition-improvement-3,职业特性,奥术传统强化 · 14级,法师,待核对,0,,Arcane Tradition feature · 14 级
+feature:overchannel,职业特性,超载施法,法师,部分,0,,Overchannel · 14 级
+feature:wizard-ability-score-improvement-4,职业特性,属性值提升 · 16级,法师,部分,0,,Ability Score Improvement · 16 级
+feature:spell-mastery,职业特性,法术精通,法师,部分,0,,Spell Mastery · 18 级
+feature:wizard-ability-score-improvement-5,职业特性,属性值提升 · 19级,法师,部分,0,,Ability Score Improvement · 19 级
+feature:signature-spell,职业特性,招牌法术,法师,部分,0,,Signature Spell · 20 级
+weapon:短棒,武器,短棒,,数据,1,快速参考第 622 行 · 武器骰及射程边界,1d4 钝击 · 快速参考第 622 行
+weapon:匕首,武器,匕首,,数据,1,快速参考第 623 行 · 武器骰及射程边界,1d4 穿刺 · 快速参考第 623 行
+weapon:巨棒,武器,巨棒,,数据,1,快速参考第 624 行 · 武器骰及射程边界,1d8 钝击 · 快速参考第 624 行
+weapon:手斧,武器,手斧,,数据,1,快速参考第 625 行 · 武器骰及射程边界,1d6 挥砍 · 快速参考第 625 行
+weapon:标枪,武器,标枪,,数据,1,快速参考第 626 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 626 行
+weapon:轻锤,武器,轻锤,,数据,1,快速参考第 627 行 · 武器骰及射程边界,1d4 钝击 · 快速参考第 627 行
+weapon:硬头锤,武器,硬头锤,,数据,1,快速参考第 628 行 · 武器骰及射程边界,1d6 钝击 · 快速参考第 628 行
+weapon:长棍,武器,长棍,,数据,1,快速参考第 629 行 · 武器骰及射程边界,1d6 钝击 · 快速参考第 629 行
+weapon:镰刀,武器,镰刀,,数据,1,快速参考第 630 行 · 武器骰及射程边界,1d4 挥砍 · 快速参考第 630 行
+weapon:矛,武器,矛,,数据,1,快速参考第 631 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 631 行
+weapon:轻弩,武器,轻弩,,数据,1,快速参考第 633 行 · 武器骰及射程边界,1d8 穿刺 · 快速参考第 633 行
+weapon:飞镖,武器,飞镖,,数据,1,快速参考第 634 行 · 武器骰及射程边界,1d4 穿刺 · 快速参考第 634 行
+weapon:短弓,武器,短弓,,数据,1,快速参考第 635 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 635 行
+weapon:投石索,武器,投石索,,数据,1,快速参考第 636 行 · 武器骰及射程边界,1d4 钝击 · 快速参考第 636 行
+weapon:战斧,武器,战斧,,数据,1,快速参考第 638 行 · 武器骰及射程边界,1d8 挥砍 · 快速参考第 638 行
+weapon:链枷,武器,链枷,,数据,1,快速参考第 639 行 · 武器骰及射程边界,1d8 钝击 · 快速参考第 639 行
+weapon:长柄刀,武器,长柄刀,,数据,1,快速参考第 640 行 · 武器骰及射程边界,1d10 挥砍 · 快速参考第 640 行
+weapon:巨斧,武器,巨斧,,数据,1,快速参考第 641 行 · 武器骰及射程边界,1d12 挥砍 · 快速参考第 641 行
+weapon:巨剑,武器,巨剑,,数据,1,快速参考第 642 行 · 武器骰及射程边界,2d6 挥砍 · 快速参考第 642 行
+weapon:长戟,武器,长戟,,数据,1,快速参考第 643 行 · 武器骰及射程边界,1d10 挥砍 · 快速参考第 643 行
+weapon:骑枪,武器,骑枪,,数据,1,快速参考第 644 行 · 武器骰及射程边界,1d12 穿刺 · 快速参考第 644 行
+weapon:长剑,武器,长剑,,数据,1,快速参考第 645 行 · 武器骰及射程边界,1d8 挥砍 · 快速参考第 645 行
+weapon:巨锤,武器,巨锤,,数据,1,快速参考第 646 行 · 武器骰及射程边界,2d6 钝击 · 快速参考第 646 行
+weapon:钉头锤,武器,钉头锤,,数据,1,快速参考第 647 行 · 武器骰及射程边界,1d8 穿刺 · 快速参考第 647 行
+weapon:长矛,武器,长矛,,数据,1,快速参考第 648 行 · 武器骰及射程边界,1d10 穿刺 · 快速参考第 648 行
+weapon:刺剑,武器,刺剑,,数据,1,快速参考第 649 行 · 武器骰及射程边界,1d8 穿刺 · 快速参考第 649 行
+weapon:弯刀,武器,弯刀,,数据,1,快速参考第 650 行 · 武器骰及射程边界,1d6 挥砍 · 快速参考第 650 行
+weapon:短剑,武器,短剑,,数据,1,快速参考第 651 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 651 行
+weapon:三叉戟,武器,三叉戟,,数据,1,快速参考第 652 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 652 行
+weapon:战镐,武器,战镐,,数据,1,快速参考第 653 行 · 武器骰及射程边界,1d8 穿刺 · 快速参考第 653 行
+weapon:战锤,武器,战锤,,数据,1,快速参考第 654 行 · 武器骰及射程边界,1d8 钝击 · 快速参考第 654 行
+weapon:鞭,武器,鞭,,数据,1,快速参考第 655 行 · 武器骰及射程边界,1d4 挥砍 · 快速参考第 655 行
+weapon:手弩,武器,手弩,,数据,1,快速参考第 658 行 · 武器骰及射程边界,1d6 穿刺 · 快速参考第 658 行
+weapon:重弩,武器,重弩,,数据,1,快速参考第 659 行 · 武器骰及射程边界,1d10 穿刺 · 快速参考第 659 行
+weapon:长弓,武器,长弓,,数据,1,快速参考第 660 行 · 武器骰及射程边界,1d8 穿刺 · 快速参考第 660 行
+core:ai,基础规则,拒绝 AI 的 HP、法术位、装备和效果写入,,通则,1,拒绝 AI 的 HP、法术位、装备和效果写入,
+core:transaction,基础规则,非法资源和异常回滚，角色引用不变,,通则,1,非法资源和异常回滚，角色引用不变,
+core:levels,基础规则,快速参考 25–47 行 · 20 级经验及熟练边界,,通则,1,快速参考 25–47 行 · 20 级经验及熟练边界,
+core:ranges,基础规则,匕首 20/60 尺 · 最大射程与劣势,,通则,1,匕首 20/60 尺 · 最大射程与劣势,
+core:trip,基础规则,推倒占用一次攻击，平手不改变状态,,通则,1,推倒占用一次攻击，平手不改变状态,
+core:grapple,基础规则,体型限制、受擒速度归零及解除,,通则,1,体型限制、受擒速度归零及解除,
+core:push,基础规则,推离五尺,,通则,1,推离五尺,
+core:help,基础规则,协助只能为队友提供一次优势,,通则,1,协助只能为队友提供一次优势,
+core:cost,基础规则,附赠法术后禁动作环法，允许动作戏法,,通则,1,附赠法术后禁动作环法，允许动作戏法,
+core:target,基础规则,无效目标不耗费资源，原专注保留,,通则,1,无效目标不耗费资源，原专注保留,
+core:turn,基础规则,非当前角色不得用动作施法,,通则,1,非当前角色不得用动作施法,
+core:duration,基础规则,1 日、10 分钟与 1 轮时长,,通则,1,1 日、10 分钟与 1 轮时长,
+core:dual,基础规则,副手正调整值不加，负调整值保留,,通则,1,副手正调整值不加，负调整值保留,
+core:mount,基础规则,坐骑倒下时消耗反应安全着地,,通则,2,坐骑倒下时消耗反应安全着地 / 火球同时伤害坐骑与骑手，坐骑豁免独立,
